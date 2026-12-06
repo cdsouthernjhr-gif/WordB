@@ -1,0 +1,466 @@
+{
+    "lobby": {
+        "game": null,
+        "room": {
+            "id": "fc3728f2-0002-40ef-bbb9-8f873908c9e8",
+            "code": "7SX83Q",
+            "status": "lobby",
+            "host_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+            "language": "en",
+            "max_players": 10,
+            "category_ids": [
+                "7c0dc514-1e42-5758-a587-04265e04b300"
+            ],
+            "total_rounds": 2,
+            "current_game_id": null,
+            "round_duration_seconds": 30
+        },
+        "round": null,
+        "players": [
+            {
+                "avatar": "fox",
+                "status": "active",
+                "is_host": true,
+                "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.362717+00:00",
+                "display_name": "Hana",
+                "last_seen_at": "2026-12-06T00:47:45.362717+00:00"
+            },
+            {
+                "avatar": "owl",
+                "status": "active",
+                "is_host": false,
+                "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "is_ready": false,
+                "joined_at": "2026-12-06T00:47:45.368408+00:00",
+                "display_name": "Amir",
+                "last_seen_at": "2026-12-06T00:47:45.368408+00:00"
+            },
+            {
+                "avatar": "cat",
+                "status": "active",
+                "is_host": false,
+                "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.37089+00:00",
+                "display_name": "Bella",
+                "last_seen_at": "2026-12-06T00:47:45.371935+00:00"
+            }
+        ],
+        "disputes": [
+        ],
+        "my_answer": null,
+        "leaderboard": [
+        ],
+        "server_time": "2026-12-06T00:47:45.374249+00:00"
+    },
+    "finished": {
+        "game": {
+            "id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "status": "finished",
+            "language": "en",
+            "winner_ids": [
+                "072bf29d-9a06-4b91-b2a9-087ce519152d"
+            ],
+            "finished_at": "2026-12-06T00:47:45.410919+00:00",
+            "total_rounds": 2,
+            "current_round_number": 2
+        },
+        "room": {
+            "id": "fc3728f2-0002-40ef-bbb9-8f873908c9e8",
+            "code": "7SX83Q",
+            "status": "lobby",
+            "host_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+            "language": "en",
+            "max_players": 10,
+            "category_ids": [
+                "7c0dc514-1e42-5758-a587-04265e04b300"
+            ],
+            "total_rounds": 2,
+            "current_game_id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "round_duration_seconds": 30
+        },
+        "round": {
+            "letter": "B",
+            "status": "closed",
+            "answers": [
+                {
+                    "points": 0,
+                    "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                    "is_valid": false,
+                    "answer_id": "c1837b9b-82fd-42f2-b53a-73165f0267ee",
+                    "group_size": 0,
+                    "normalized": "",
+                    "raw_answer": "",
+                    "display_name": "Amir",
+                    "review_override": null,
+                    "validation_status": "empty"
+                },
+                {
+                    "points": 0,
+                    "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                    "is_valid": false,
+                    "answer_id": "d6be0067-81f7-445e-b6da-c54ca9b5dd04",
+                    "group_size": 0,
+                    "normalized": "",
+                    "raw_answer": "",
+                    "display_name": "Bella",
+                    "review_override": null,
+                    "validation_status": "empty"
+                },
+                {
+                    "points": 0,
+                    "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                    "is_valid": false,
+                    "answer_id": "ef6be7fc-1b27-43ac-a5ef-103641a4d465",
+                    "group_size": 0,
+                    "normalized": "",
+                    "raw_answer": "",
+                    "display_name": "Hana",
+                    "review_override": null,
+                    "validation_status": "empty"
+                }
+            ],
+            "ends_at": "2026-12-06T00:48:15.409357+00:00",
+            "game_id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "round_id": "aa6d29fe-6080-4d71-9c0b-03fe72dacd81",
+            "closed_at": "2026-12-06T00:47:45.412525+00:00",
+            "starts_at": "2026-12-06T00:47:45.409357+00:00",
+            "category_id": "7c0dc514-1e42-5758-a587-04265e04b300",
+            "round_number": 2,
+            "category_name": {
+                "en": "Countries",
+                "ms": "Negara"
+            },
+            "scoring_version": 1,
+            "dispute_deadline": "2026-12-06T00:48:45.412525+00:00",
+            "eligible_player_ids": [
+                "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "f406bb81-d1e3-40da-bbf9-b902ea3cfe23"
+            ],
+            "eligible_player_count": 3
+        },
+        "players": [
+            {
+                "avatar": "fox",
+                "status": "active",
+                "is_host": true,
+                "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.362717+00:00",
+                "display_name": "Hana",
+                "last_seen_at": "2026-12-06T00:47:45.386252+00:00"
+            },
+            {
+                "avatar": "owl",
+                "status": "active",
+                "is_host": false,
+                "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "is_ready": false,
+                "joined_at": "2026-12-06T00:47:45.368408+00:00",
+                "display_name": "Amir",
+                "last_seen_at": "2026-12-06T00:47:45.394739+00:00"
+            },
+            {
+                "avatar": "cat",
+                "status": "active",
+                "is_host": false,
+                "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                "is_ready": false,
+                "joined_at": "2026-12-06T00:47:45.37089+00:00",
+                "display_name": "Bella",
+                "last_seen_at": "2026-12-06T00:47:45.397715+00:00"
+            }
+        ],
+        "disputes": [
+        ],
+        "my_answer": {
+            "points": 0,
+            "answer_id": "ef6be7fc-1b27-43ac-a5ef-103641a4d465",
+            "raw_answer": "",
+            "validation_status": "empty"
+        },
+        "leaderboard": [
+            {
+                "rank": 1,
+                "total": 3,
+                "avatar": "fox",
+                "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "display_name": "Hana",
+                "unique_answers": 1,
+                "duplicate_answers": 0
+            },
+            {
+                "rank": 2,
+                "total": 1,
+                "avatar": "owl",
+                "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "display_name": "Amir",
+                "unique_answers": 0,
+                "duplicate_answers": 1
+            },
+            {
+                "rank": 2,
+                "total": 1,
+                "avatar": "cat",
+                "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                "display_name": "Bella",
+                "unique_answers": 0,
+                "duplicate_answers": 1
+            }
+        ],
+        "server_time": "2026-12-06T00:47:45.420062+00:00"
+    },
+    "round_active": {
+        "game": {
+            "id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "status": "in_progress",
+            "language": "en",
+            "winner_ids": [
+            ],
+            "finished_at": null,
+            "total_rounds": 2,
+            "current_round_number": 1
+        },
+        "room": {
+            "id": "fc3728f2-0002-40ef-bbb9-8f873908c9e8",
+            "code": "7SX83Q",
+            "status": "playing",
+            "host_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+            "language": "en",
+            "max_players": 10,
+            "category_ids": [
+                "7c0dc514-1e42-5758-a587-04265e04b300"
+            ],
+            "total_rounds": 2,
+            "current_game_id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "round_duration_seconds": 30
+        },
+        "round": {
+            "letter": "M",
+            "status": "active",
+            "answers": [
+            ],
+            "ends_at": "2026-12-06T00:48:15.382699+00:00",
+            "game_id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "round_id": "a4b871a0-622e-44b9-9f7b-dbac4839d63a",
+            "closed_at": null,
+            "starts_at": "2026-12-06T00:47:45.382699+00:00",
+            "category_id": "7c0dc514-1e42-5758-a587-04265e04b300",
+            "round_number": 1,
+            "category_name": {
+                "en": "Countries",
+                "ms": "Negara"
+            },
+            "submitted_count": 1,
+            "eligible_player_ids": [
+                "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "f406bb81-d1e3-40da-bbf9-b902ea3cfe23"
+            ],
+            "eligible_player_count": 3
+        },
+        "players": [
+            {
+                "avatar": "fox",
+                "status": "active",
+                "is_host": true,
+                "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.362717+00:00",
+                "display_name": "Hana",
+                "last_seen_at": "2026-12-06T00:47:45.386252+00:00"
+            },
+            {
+                "avatar": "owl",
+                "status": "active",
+                "is_host": false,
+                "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.368408+00:00",
+                "display_name": "Amir",
+                "last_seen_at": "2026-12-06T00:47:45.37504+00:00"
+            },
+            {
+                "avatar": "cat",
+                "status": "active",
+                "is_host": false,
+                "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.37089+00:00",
+                "display_name": "Bella",
+                "last_seen_at": "2026-12-06T00:47:45.371935+00:00"
+            }
+        ],
+        "disputes": [
+        ],
+        "my_answer": {
+            "points": 0,
+            "answer_id": "b9af4913-7cd1-4502-91d9-03ec5bbb2aa5",
+            "raw_answer": "Malaysia",
+            "validation_status": "valid"
+        },
+        "leaderboard": [
+        ],
+        "server_time": "2026-12-06T00:47:45.393015+00:00"
+    },
+    "round_results": {
+        "game": {
+            "id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "status": "in_progress",
+            "language": "en",
+            "winner_ids": [
+            ],
+            "finished_at": null,
+            "total_rounds": 2,
+            "current_round_number": 1
+        },
+        "room": {
+            "id": "fc3728f2-0002-40ef-bbb9-8f873908c9e8",
+            "code": "7SX83Q",
+            "status": "playing",
+            "host_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+            "language": "en",
+            "max_players": 10,
+            "category_ids": [
+                "7c0dc514-1e42-5758-a587-04265e04b300"
+            ],
+            "total_rounds": 2,
+            "current_game_id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "round_duration_seconds": 30
+        },
+        "round": {
+            "letter": "M",
+            "status": "closed",
+            "answers": [
+                {
+                    "points": 3,
+                    "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                    "is_valid": true,
+                    "answer_id": "b9af4913-7cd1-4502-91d9-03ec5bbb2aa5",
+                    "group_size": 1,
+                    "normalized": "malaysia",
+                    "raw_answer": "Malaysia",
+                    "display_name": "Hana",
+                    "review_override": null,
+                    "validation_status": "valid"
+                },
+                {
+                    "points": 1,
+                    "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                    "is_valid": true,
+                    "answer_id": "381bc3d3-40b0-474d-9501-0e8184cbef5a",
+                    "group_size": 2,
+                    "normalized": "mexico",
+                    "raw_answer": "Mexico",
+                    "display_name": "Amir",
+                    "review_override": null,
+                    "validation_status": "valid"
+                },
+                {
+                    "points": 1,
+                    "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                    "is_valid": true,
+                    "answer_id": "afbc284c-271e-4eba-911e-8b01d9efe78c",
+                    "group_size": 2,
+                    "normalized": "mexico",
+                    "raw_answer": "Mexico",
+                    "display_name": "Bella",
+                    "review_override": null,
+                    "validation_status": "valid"
+                }
+            ],
+            "ends_at": "2026-12-06T00:48:15.382699+00:00",
+            "game_id": "e268290e-a6b8-40ca-8751-73c27609e96c",
+            "round_id": "a4b871a0-622e-44b9-9f7b-dbac4839d63a",
+            "closed_at": "2026-12-06T00:47:45.399911+00:00",
+            "starts_at": "2026-12-06T00:47:45.382699+00:00",
+            "category_id": "7c0dc514-1e42-5758-a587-04265e04b300",
+            "round_number": 1,
+            "category_name": {
+                "en": "Countries",
+                "ms": "Negara"
+            },
+            "scoring_version": 1,
+            "dispute_deadline": "2026-12-06T00:48:45.399911+00:00",
+            "eligible_player_ids": [
+                "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "f406bb81-d1e3-40da-bbf9-b902ea3cfe23"
+            ],
+            "eligible_player_count": 3
+        },
+        "players": [
+            {
+                "avatar": "fox",
+                "status": "active",
+                "is_host": true,
+                "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.362717+00:00",
+                "display_name": "Hana",
+                "last_seen_at": "2026-12-06T00:47:45.386252+00:00"
+            },
+            {
+                "avatar": "owl",
+                "status": "active",
+                "is_host": false,
+                "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.368408+00:00",
+                "display_name": "Amir",
+                "last_seen_at": "2026-12-06T00:47:45.394739+00:00"
+            },
+            {
+                "avatar": "cat",
+                "status": "active",
+                "is_host": false,
+                "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                "is_ready": true,
+                "joined_at": "2026-12-06T00:47:45.37089+00:00",
+                "display_name": "Bella",
+                "last_seen_at": "2026-12-06T00:47:45.397715+00:00"
+            }
+        ],
+        "disputes": [
+        ],
+        "my_answer": {
+            "points": 1,
+            "answer_id": "afbc284c-271e-4eba-911e-8b01d9efe78c",
+            "raw_answer": "Mexico",
+            "validation_status": "valid"
+        },
+        "leaderboard": [
+            {
+                "rank": 1,
+                "total": 3,
+                "avatar": "fox",
+                "user_id": "072bf29d-9a06-4b91-b2a9-087ce519152d",
+                "display_name": "Hana",
+                "unique_answers": 1,
+                "duplicate_answers": 0
+            },
+            {
+                "rank": 2,
+                "total": 1,
+                "avatar": "owl",
+                "user_id": "cf69b7ec-5792-4a3b-be62-7365ee8f84ad",
+                "display_name": "Amir",
+                "unique_answers": 0,
+                "duplicate_answers": 1
+            },
+            {
+                "rank": 2,
+                "total": 1,
+                "avatar": "cat",
+                "user_id": "f406bb81-d1e3-40da-bbf9-b902ea3cfe23",
+                "display_name": "Bella",
+                "unique_answers": 0,
+                "duplicate_answers": 1
+            }
+        ],
+        "server_time": "2026-12-06T00:47:45.404399+00:00"
+    }
+}

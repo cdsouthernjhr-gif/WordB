@@ -4,6 +4,8 @@ import 'package:go_router/go_router.dart';
 import '../features/authentication/presentation/auth_screens.dart';
 import '../features/home/presentation/home_screens.dart';
 import '../features/home/presentation/splash_onboarding_screens.dart';
+import '../features/multiplayer/presentation/multiplayer_screens.dart';
+import '../features/multiplayer/presentation/room_screen.dart';
 import '../features/single_player/presentation/single_player_game_screen.dart';
 import '../features/single_player/presentation/single_player_result_screens.dart';
 import '../features/single_player/presentation/single_player_setup_screen.dart';
@@ -39,6 +41,20 @@ final routerProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(path: '/single/history', builder: (_, _) => const SinglePlayerHistoryScreen()),
       GoRoute(path: '/single/best', builder: (_, _) => const PersonalBestScreen()),
+      GoRoute(path: '/mp', builder: (_, _) => const MultiplayerHomeScreen()),
+      GoRoute(path: '/mp/create', builder: (_, _) => const CreateRoomScreen()),
+      GoRoute(
+        path: '/mp/join',
+        builder: (_, s) => JoinRoomScreen(initialCode: s.uri.queryParameters['code']),
+      ),
+      GoRoute(
+        path: '/mp/room/:id',
+        builder: (_, s) => RoomScreen(roomId: s.pathParameters['id']!),
+      ),
+      GoRoute(
+        path: '/mp/room/:id/settings',
+        builder: (_, s) => RoomSettingsScreen(roomId: s.pathParameters['id']!),
+      ),
     ],
   );
   ref.onDispose(router.dispose);
