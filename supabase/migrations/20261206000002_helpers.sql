@@ -36,7 +36,9 @@ create or replace function public.wb_normalize(p_text text)
 returns text language plpgsql immutable parallel safe set search_path = public, pg_temp as $$
 declare v text := coalesce(p_text, '');
 begin
-  v := normalize(v, NFC);
+  -- No NFC here: the display form keeps the input composition so it is
+  -- byte-identical to the Dart client. Comparisons use wb_match_key, which is
+  -- insensitive to composed vs decomposed input (marks are stripped/folded).
   v := regexp_replace(v, '[\u200B\u200C\u200D\u2060\uFEFF]', '', 'g');
   v := regexp_replace(v, '[\u00A0\u2000-\u200A\u202F\u205F\u3000]', ' ', 'g');
   v := translate(v, U&'\2018\2019\02BC`\00B4\2013\2014\2010\2011', '''''''''''-----');
