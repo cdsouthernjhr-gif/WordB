@@ -1,0 +1,253 @@
+# slug: objects
+# name_en: Objects
+# name_ms: Objek
+# desc_en: Everyday things found at home, school or work
+# desc_ms: Benda harian di rumah, sekolah atau tempat kerja
+# aliases_en: object, thing, item
+# aliases_ms: objek, barang, benda
+# icon: category
+[en]
+Alarm Clock
+Armchair
+Backpack
+Bag
+Ball
+Balloon
+Basket
+Bath
+Battery
+Bed
+Bell
+Belt
+Bench
+Bicycle Pump
+Blanket
+Book
+Bookshelf
+Bottle
+Bowl
+Box
+Broom
+Brush
+Bucket
+Button
+Calculator
+Calendar
+Camera
+Candle
+Carpet
+Chair
+Charger
+Clock
+Comb
+Computer
+Cup
+Cupboard
+Curtain
+Cushion
+Desk
+Diary
+Dice
+Dish
+Door
+Drawer
+Earring
+Envelope
+Eraser
+Fan
+Flag
+Flashlight | Torch
+Fork
+Frame
+Glass
+Glasses | Spectacles
+Glove
+Globe
+Guitar
+Hairbrush
+Hanger
+Hat
+Headphones
+Helmet
+Jar
+Jacket
+Kettle
+Key
+Keyboard
+Kite
+Knife
+Ladder
+Lamp
+Laptop
+Lock
+Magazine
+Magnet
+Map
+Marker
+Mask
+Mat
+Mattress
+Microphone
+Mirror
+Mop
+Mug
+Necklace
+Needle
+Newspaper
+Notebook
+Painting
+Pan
+Paper
+Pen
+Pencil
+Phone | Telephone
+Piano
+Picture
+Pillow
+Plate
+Pot
+Purse
+Radio
+Remote
+Ring
+Rope
+Ruler
+Rug
+Scarf
+Scissors
+Shelf
+Shoe
+Soap
+Sock
+Sofa
+Spoon
+Stapler
+Stool
+Suitcase
+Sunglasses
+Table
+Tablet
+Teapot
+Television | TV
+Tissue
+Toothbrush
+Toothpaste
+Towel
+Toy
+Tray
+Umbrella
+Vase
+Wallet
+Watch
+Whistle
+Window
+Yo-yo
+Zipper
+[ms]
+Almari
+Baju
+Bakul
+Baldi
+Bantal
+Barang Kemas
+Basikal
+Beg
+Beg Duit | Dompet
+Belon
+Bola
+Botol
+Buku
+Bekas Pensel
+Cawan
+Cermin
+Cermin Mata
+Cincin
+Dapur
+Dulang
+Gelang
+Gelas
+Gitar
+Gunting
+Jam
+Jam Dinding
+Jam Tangan
+Jarum
+Kain
+Kalendar
+Kalkulator
+Kamera
+Kasut
+Katil
+Kerusi
+Kipas
+Komputer
+Kotak
+Kuali
+Kunci
+Lampu
+Langsir
+Layang-Layang
+Lilin
+Mangkuk
+Meja
+Mikrofon
+Mop
+Pemadam
+Pembaris
+Pen
+Pensel
+Penyapu
+Periuk
+Peti Ais
+Peti Sejuk
+Pinggan
+Pintu
+Piano
+Radio
+Rantai
+Payung
+Peta
+Sabun
+Sarung Tangan
+Selimut
+Seluar
+Sikat
+Stokin
+Sudu
+Surat Khabar
+Tali
+Tali Pinggang
+Tikar
+Televisyen | TV
+Tingkap
+Topi
+Topi Keledar
+Tuala
+Ubat Gigi
+Berus Gigi
+Wisel
+Telefon
+Tablet
+Sofa
+Rak Buku
+Bingkai
+Cerek
+Teko
+Garpu
+Pisau
+Mancis
+Bateri
+Pengecas
+Kusyen
+Permaidani
+Pasu
+Dadu
+Anak Kunci
+Gasing
+Wau
+Congkak
+Kad
+Jaket
+Skaf
+Bekas Air
+Bakul Sampah | Tong Sampah

@@ -1,0 +1,152 @@
+# slug: body_parts
+# name_en: Body Parts
+# name_ms: Anggota Badan
+# desc_en: Parts of the human body
+# desc_ms: Bahagian tubuh manusia
+# aliases_en: body part
+# aliases_ms: anggota badan, bahagian badan
+# icon: accessibility_new
+[en]
+Ankle
+Arm
+Armpit
+Artery
+Back
+Belly
+Bladder
+Blood
+Bone
+Brain
+Calf
+Cheek
+Chest
+Chin
+Collarbone
+Ear
+Elbow
+Eye
+Eyebrow
+Eyelash
+Eyelid
+Face
+Finger
+Fingernail | Nail
+Foot
+Forehead
+Gum
+Hair
+Hand
+Head
+Heart
+Heel
+Hip
+Intestine
+Jaw
+Kidney
+Knee
+Kneecap
+Knuckle
+Leg
+Lip
+Liver
+Lung
+Mouth
+Muscle
+Navel | Belly Button
+Neck
+Nerve
+Nose
+Nostril
+Palm
+Pancreas
+Rib
+Scalp
+Shin
+Shoulder
+Skin
+Skull
+Spine
+Stomach
+Teeth | Tooth
+Temple
+Thigh
+Throat
+Thumb
+Toe
+Tongue
+Tonsil
+Vein
+Waist
+Wrist
+[ms]
+Bahu
+Betis
+Bibir
+Buku Lali
+Buku Lima
+Buah Pinggang
+Darah
+Dada
+Dagu
+Dahi
+Gigi
+Gusi
+Hati
+Hidung
+Jantung
+Jari
+Jari Kaki
+Kaki
+Kening
+Kepala
+Kuku
+Kulit
+Kening Mata
+Kelopak Mata
+Leher
+Lengan
+Lidah
+Lutut
+Mata
+Mulut
+Muka | Wajah
+Otak
+Otot
+Paha
+Paru-Paru
+Perut
+Pinggang
+Pinggul
+Pipi
+Pusat
+Punggung
+Rambut
+Rahang
+Rusuk | Tulang Rusuk
+Siku
+Tangan
+Telinga
+Tapak Tangan
+Tapak Kaki
+Tekak
+Tengkuk
+Tengkorak
+Tulang
+Tulang Belakang
+Tumit
+Urat
+Usus
+Bulu Mata
+Ibu Jari
+Kelingking
+Ketiak
+Kerongkong
+Limpa
+Pundi Kencing
+Saraf
+Ubun-Ubun
+Gegendang Telinga
+Anak Tekak
+Lesung Pipit
+Janggut
+Misai

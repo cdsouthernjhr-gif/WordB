@@ -1,0 +1,147 @@
+# slug: vehicles
+# name_en: Vehicles
+# name_ms: Kenderaan
+# desc_en: Things that carry people or goods
+# desc_ms: Benda yang membawa orang atau barang
+# aliases_en: vehicle, transport
+# aliases_ms: kenderaan, pengangkutan
+# icon: directions_car
+[en]
+Aeroplane | Airplane | Plane
+Airship
+Ambulance
+Amphibious Vehicle
+Barge
+Bicycle | Bike
+Blimp
+Boat
+Bulldozer
+Bus
+Cable Car
+Camper Van | Campervan
+Canoe
+Car
+Caravan
+Carriage
+Cart
+Catamaran
+Chariot
+Coach
+Convertible
+Crane
+Cruise Ship
+Dinghy
+Dump Truck
+Electric Scooter
+Excavator
+Ferry
+Fire Engine | Fire Truck
+Forklift
+Glider
+Golf Cart
+Gondola
+Hearse
+Helicopter
+Hovercraft
+Jeep
+Jet
+Jet Ski
+Kayak
+Lorry
+Minibus
+Minivan
+Moped
+Motorcycle | Motorbike
+Monorail
+Pickup Truck | Pickup
+Police Car
+Raft
+Rickshaw
+Rocket
+Sailboat
+Scooter
+Sedan
+Segway
+Ship
+Skateboard
+Sledge | Sled
+Snowmobile
+Spaceship | Spacecraft
+Submarine
+Subway
+SUV
+Tank
+Taxi | Cab
+Tractor
+Train
+Tram
+Tricycle
+Trolley
+Truck
+Tugboat
+Unicycle
+Van
+Wagon
+Yacht
+[ms]
+Ambulans
+Basikal
+Bas
+Bas Mini
+Bot
+Beca
+Feri
+Helikopter
+Jentera
+Jentolak
+Kapal
+Kapal Angkasa
+Kapal Layar
+Kapal Selam
+Kapal Terbang
+Kapal Pesiar
+Kereta
+Kereta Api
+Kereta Kebal
+Kereta Kuda
+Kereta Lembu
+Kereta Polis
+Kereta Sorong
+Kereta Bomba | Jentera Bomba
+Kenderaan Pacuan Empat Roda | Pacuan Empat Roda
+Kanu
+Kayak
+Lori
+Monorel
+Motosikal | Motor
+Perahu
+Pesawat
+Rakit
+Roket
+Sampan
+Skuter
+Teksi
+Traktor
+Tram
+Treler
+Trak
+Van
+Jet
+Kren
+Jeep
+Kapal Korek
+Bas Sekolah
+Bas Ekspres
+Kereta Kabel
+Papan Luncur
+Lori Tunda
+Lori Sampah
+Basikal Roda Tiga
+Gerabak
+Kapal Tunda
+Kapal Persiaran
+Jet Ski
+Belon Udara Panas
+Kapal Pengangkut
+Bot Laju
+Komuter

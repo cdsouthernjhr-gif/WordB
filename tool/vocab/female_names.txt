@@ -1,0 +1,111 @@
+# slug: female_names
+# name_en: Female Names
+# name_ms: Nama Perempuan
+# desc_en: Common female first names (Malaysian and international)
+# desc_ms: Nama perempuan yang biasa (Malaysia dan antarabangsa)
+# aliases_en: girl name, female name
+# aliases_ms: nama perempuan
+# icon: woman
+[en,ms]
+Adlina
+Aina
+Aishah | Aisyah
+Alia
+Alice
+Amalina
+Amanda
+Amelia
+Amira
+Anis
+Anna
+Aqilah
+Asma
+Atiqah
+Aziza
+Bella
+Catherine
+Charlotte
+Chloe
+Diana
+Dina
+Elena
+Elizabeth
+Ella
+Emily
+Emma
+Farah
+Faridah
+Fatimah
+Grace
+Hana
+Hannah
+Hawa
+Hidayah
+Huda
+Intan
+Isabella
+Jane
+Jasmine
+Jennifer
+Jessica
+Julia
+Kamala
+Karen
+Kartika
+Kate
+Khadijah
+Laila | Layla
+Laura
+Lily
+Linda
+Lisa
+Lucy
+Maria
+Mariam | Maryam
+Mary
+Maya
+Mei Ling
+Melissa
+Mia
+Michelle
+Mira
+Nabila
+Nadia
+Najwa
+Natasha
+Nora
+Noraini
+Norliza
+Nur | Nurul
+Nurhaliza
+Olivia
+Priya
+Puteri | Putri
+Qistina
+Rachel
+Rania
+Rosnah
+Rozita
+Safiya
+Sakinah
+Salmah
+Sarah
+Siti
+Sofia | Sophia
+Suraya
+Susan
+Syahirah
+Syafiqah
+Tasha
+Tina
+Ummi
+Valerie
+Victoria
+Wani
+Wardah
+Yasmin
+Yati
+Zahra
+Zaitun
+Zara
+Zulaikha

@@ -1,0 +1,183 @@
+# slug: food
+# name_en: Food
+# name_ms: Makanan
+# desc_en: Dishes, snacks and foods
+# desc_ms: Hidangan, kudapan dan makanan
+# aliases_en: dish, meal
+# aliases_ms: makanan, hidangan
+# icon: restaurant
+[en]
+Apple Pie
+Bacon
+Bagel
+Baguette
+Biryani
+Biscuit
+Bread
+Brownie
+Burger | Hamburger
+Burrito
+Butter
+Cake
+Candy
+Cereal
+Cheese
+Cheesecake
+Chicken Rice
+Chips
+Chocolate
+Chowder
+Cookie
+Corn Flakes
+Croissant
+Cupcake
+Curry
+Custard
+Dim Sum
+Donut | Doughnut
+Dumpling
+Egg
+Enchilada
+Falafel
+Fish and Chips
+Flatbread
+Fried Chicken
+Fried Rice
+French Fries | Fries
+Fudge
+Granola
+Gravy
+Hot Dog
+Hummus
+Ice Cream
+Jam
+Jelly
+Kebab
+Ketchup
+Lasagna | Lasagne
+Laksa
+Lollipop
+Macaroni
+Meatball
+Muffin
+Mushroom Soup
+Nachos
+Noodles
+Nugget
+Oatmeal
+Omelette | Omelet
+Pancake
+Pasta
+Pastry
+Pie
+Pizza
+Popcorn
+Porridge
+Pretzel
+Pudding
+Quiche
+Ramen
+Ravioli
+Rice
+Risotto
+Roti Canai
+Salad
+Sandwich
+Satay
+Sausage
+Scone
+Soup
+Spaghetti
+Steak
+Stew
+Sushi
+Taco
+Tart
+Toast
+Tofu
+Tortilla
+Waffle
+Yogurt | Yoghurt
+Zucchini Bread
+[ms]
+Apam Balik
+Ayam Goreng
+Ayam Penyet
+Bihun
+Bubur
+Cendol
+Char Kuey Teow | Kuey Teow
+Cucur
+Dodol
+Donat
+Gulai
+Ikan Bakar
+Jemput-Jemput
+Kari
+Karipap
+Keropok
+Ketupat
+Kek
+Kuih
+Kuih Lapis
+Laksa
+Lemang
+Lempeng
+Mee Goreng | Mi Goreng
+Mee Rebus
+Mee Kari
+Murtabak
+Nasi Ayam
+Nasi Dagang
+Nasi Goreng
+Nasi Kandar
+Nasi Kerabu
+Nasi Lemak
+Nasi Minyak
+Nasi Tomato
+Onde-Onde | Ondeh-Ondeh
+Otak-Otak
+Pais Ikan
+Pajeri
+Pengat
+Pisang Goreng
+Pulut
+Puding
+Rendang
+Rojak
+Roti
+Roti Canai
+Roti Jala
+Roti John
+Sambal
+Sate | Satay
+Serunding
+Sup
+Tapai
+Tauhu
+Tempe | Tempeh
+Telur
+Wajik
+Yong Tau Foo
+Asam Pedas
+Burger
+Piza
+Sushi
+Spageti
+Biskut
+Coklat
+Aiskrim
+Kerepek
+Lepat
+Lompat Tikam
+Bingka
+Seri Muka
+Bahulu
+Gado-Gado
+Mi Bandung
+Sup Tulang
+Kurma
+Ikan Masak Lemak
+Tomyam | Tom Yam
+Satar
+Putu Piring

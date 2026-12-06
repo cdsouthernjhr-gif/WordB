@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Runs the Word Battle database test suite against a disposable local Postgres
+# database: shim + migrations + seed + tests. Requires psql/createdb on PATH and
+# PGHOST/PGPORT/PGUSER pointing at a superuser connection.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+DB=${WB_TEST_DB:-wb_test_$$}
+cleanup() { dropdb --if-exists "$DB" >/dev/null 2>&1 || true; }
+[ -n "${WB_KEEP_DB:-}" ] || trap cleanup EXIT
+
+createdb "$DB"
+psql -q -v ON_ERROR_STOP=1 -d "$DB" -f supabase/tests/00_supabase_shim.sql >/dev/null
+for f in supabase/migrations/*.sql; do psql -q -v ON_ERROR_STOP=1 -d "$DB" -f "$f" >/dev/null; done
+psql -q -v ON_ERROR_STOP=1 -d "$DB" -f supabase/seed.sql >/dev/null
+psql -q -v ON_ERROR_STOP=1 -d "$DB" -f supabase/tests/01_test_helpers.sql >/dev/null
+
+pass=0
+for t in supabase/tests/[1-9][0-9]_*_test.sql; do
+  echo "== $t"
+  out=$(psql -X -v ON_ERROR_STOP=1 -d "$DB" -f "$t" 2>&1) || { echo "$out" | grep -v '^ *$' | tail -15; echo "FAILED: $t"; exit 1; }
+  n=$(echo "$out" | grep -c 'NOTICE:  ok - ' || true)
+  pass=$((pass + n))
+  echo "   $n assertions passed"
+done
+for t in supabase/tests/[1-9][0-9]_*_test.sh; do
+  [ -e "$t" ] || continue
+  echo "== $t"
+  WB_TEST_DB="$DB" bash "$t"
+done
+echo "ALL DATABASE TESTS PASSED ($pass SQL assertions)"

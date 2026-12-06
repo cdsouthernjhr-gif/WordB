@@ -1,0 +1,134 @@
+# slug: states
+# name_en: States
+# name_ms: Negeri
+# desc_en: States, provinces and federal territories (Malaysia, USA, Australia, India and more)
+# desc_ms: Negeri, wilayah dan wilayah persekutuan (Malaysia, Amerika Syarikat, Australia, India dan lain-lain)
+# aliases_en: state, province
+# aliases_ms: negeri, wilayah
+# icon: map
+[en,ms]
+Johor
+Kedah
+Kelantan
+Melaka | Malacca
+Negeri Sembilan
+Pahang
+Penang | Pulau Pinang
+Perak
+Perlis
+Sabah
+Sarawak
+Selangor
+Terengganu
+Kuala Lumpur
+Labuan
+Putrajaya
+Alabama
+Alaska
+Arizona
+Arkansas
+California
+Colorado
+Connecticut
+Delaware
+Florida
+Georgia
+Hawaii
+Idaho
+Illinois
+Indiana
+Iowa
+Kansas
+Kentucky
+Louisiana
+Maine
+Maryland
+Massachusetts
+Michigan
+Minnesota
+Mississippi
+Missouri
+Montana
+Nebraska
+Nevada
+New Hampshire
+New Jersey
+New Mexico
+New York
+North Carolina
+North Dakota
+Ohio
+Oklahoma
+Oregon
+Pennsylvania
+Rhode Island
+South Carolina
+South Dakota
+Tennessee
+Texas
+Utah
+Vermont
+Virginia
+Washington
+West Virginia
+Wisconsin
+Wyoming
+New South Wales
+Queensland
+South Australia
+Tasmania
+Victoria
+Western Australia
+Northern Territory
+Andhra Pradesh
+Assam
+Bihar
+Goa
+Gujarat
+Haryana
+Karnataka
+Kerala
+Madhya Pradesh
+Maharashtra
+Odisha
+Punjab
+Rajasthan
+Tamil Nadu
+Telangana
+Uttar Pradesh
+West Bengal
+Aceh
+Bali
+Jawa Barat | West Java
+Jawa Tengah | Central Java
+Jawa Timur | East Java
+Kalimantan Barat | West Kalimantan
+Kalimantan Timur | East Kalimantan
+Riau
+Sumatera Utara | North Sumatra
+Sumatera Barat | West Sumatra
+Papua
+Yogyakarta
+Alberta
+British Columbia
+Manitoba
+New Brunswick
+Newfoundland and Labrador | Newfoundland
+Nova Scotia
+Ontario
+Prince Edward Island
+Quebec
+Saskatchewan
+Bavaria | Bayern
+Berlin
+Hamburg
+Hesse | Hessen
+Saxony | Sachsen
+Guangdong
+Sichuan
+Yunnan
+Hokkaido
+Okinawa
+Mindanao
+Chiang Mai
+Phuket

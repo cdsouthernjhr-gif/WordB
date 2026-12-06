@@ -1,0 +1,138 @@
+# slug: brands
+# name_en: Brands
+# name_ms: Jenama
+# desc_en: Well-known company and product brands
+# desc_ms: Jenama syarikat dan produk terkenal
+# aliases_en: brand, company
+# aliases_ms: jenama, syarikat
+# icon: sell
+[en,ms]
+Adidas
+Adobe
+AirAsia
+Amazon
+Apple
+Asus
+Audi
+Axiata
+Baskin Robbins
+Bata
+BMW
+Boeing
+Bonuskad
+Burger King
+Canon
+Casio
+Celcom
+Chanel
+Chevrolet
+Cisco
+Coca-Cola | Coke
+Colgate
+Converse
+Dell
+Digi
+Disney
+Dunkin
+Dutch Lady
+Facebook
+FedEx
+Ferrari
+Fila
+Ford
+Gardenia
+Gillette
+Google
+Gucci
+Heineken
+Hermes
+Honda
+HP | Hewlett Packard
+Huawei
+Hyundai
+IBM
+IKEA
+Intel
+Jaguar
+Julie's
+KFC
+Kia
+Kodak
+Lamborghini
+Lego
+Lenovo
+Lexus
+LG
+Lipton
+Louis Vuitton
+Maggi
+Malaysia Airlines | MAS
+Marrybrown
+Mattel
+Maxis
+Mazda
+McDonald's
+Mercedes | Mercedes-Benz
+Microsoft
+Milo
+Mitsubishi
+Motorola
+Myvi
+Nescafe
+Nestle
+Netflix
+Nike
+Nikon
+Nintendo
+Nissan
+Nokia
+Nvidia
+Old Town
+Oppo
+Oracle
+Panasonic
+Pepsi
+Perodua
+Petronas
+Philips
+Pizza Hut
+Porsche
+Prada
+Proton
+Puma
+Ralph Lauren
+Ray-Ban | Rayban
+Realme
+Reebok
+Rolex
+Samsung
+Secret Recipe
+Sharp
+Shell
+Shopee
+Siemens
+Sony
+Spotify
+Starbucks
+Subway
+Suzuki
+Tesla
+TikTok
+Toshiba
+Toyota
+Twitter
+Uber
+Uniqlo
+Unilever
+Vans
+Visa
+Vivo
+Volkswagen | VW
+Volvo
+Walmart
+Xiaomi
+Yamaha
+Yahoo
+YouTube
+Zara
+Zoom

@@ -1,0 +1,168 @@
+# slug: sports
+# name_en: Sports
+# name_ms: Sukan
+# desc_en: Sports and games played competitively
+# desc_ms: Sukan dan permainan pertandingan
+# aliases_en: sport, game
+# aliases_ms: sukan, permainan
+# icon: sports_soccer
+[en]
+Aerobics
+American Football
+Archery
+Athletics
+Badminton
+Baseball
+Basketball
+Biathlon
+Billiards
+Bobsleigh
+Bodybuilding
+Bowling
+Boxing
+Canoeing
+Chess
+Climbing | Rock Climbing
+Cricket
+Croquet
+Curling
+Cycling
+Darts
+Diving
+Dodgeball
+Equestrian | Horse Riding
+Fencing
+Field Hockey
+Football | Soccer
+Futsal
+Golf
+Gymnastics
+Handball
+Hiking
+Hockey
+Ice Hockey
+Ice Skating | Skating
+Javelin
+Judo
+Jujitsu
+Karate
+Kayaking
+Kickboxing
+Kite Flying
+Lacrosse
+Long Jump
+Marathon
+Motor Racing
+Mountain Biking
+Netball
+Paragliding
+Parkour
+Pentathlon
+Pickleball
+Polo
+Powerlifting
+Racquetball
+Rafting
+Rowing
+Rugby
+Running
+Sailing
+Sepak Takraw
+Shooting
+Shot Put
+Silat
+Skateboarding
+Skiing
+Skydiving
+Snooker
+Snowboarding
+Softball
+Squash
+Sumo
+Surfing
+Swimming
+Table Tennis | Ping Pong
+Taekwondo
+Tennis
+Triathlon
+Tug of War
+Volleyball
+Wakeboarding
+Water Polo
+Weightlifting
+Windsurfing
+Wrestling
+Wushu
+Yoga
+[ms]
+Badminton
+Bola Baling
+Bola Jaring
+Bola Keranjang
+Bola Sepak
+Bola Tampar
+Boling
+Catur
+Congkak
+Gimrama
+Golf
+Gusti
+Hoki
+Hoki Ais
+Kriket
+Karate
+Kayak
+Lari Berganti-Ganti
+Lompat Jauh
+Lompat Tinggi
+Lompat Bergalah
+Lumba Basikal
+Lumba Kereta
+Lumba Kuda
+Lumba Lari
+Lontar Peluru
+Lontar Lembing
+Lontar Cakera
+Maraton
+Memanah
+Memancing
+Mendaki
+Menembak
+Menyelam
+Mendayung
+Ping Pong | Pingpong
+Ragbi
+Renang
+Sepak Takraw
+Silat | Pencak Silat
+Skuasy
+Snuker
+Taekwondo
+Tenis
+Tenis Meja
+Tinju
+Tarik Tali
+Wushu
+Futsal
+Gasing
+Wau
+Berbasikal
+Berenang
+Berlari
+Bermain Ski | Ski
+Luncur Ais
+Luncur Air
+Judo
+Yoga
+Angkat Berat
+Bina Badan
+Ekuestrian
+Polo Air
+Sofbol
+Besbol
+Biliard
+Dart
+Merentas Desa
+Triatlon
+Kabadi
+Sumo

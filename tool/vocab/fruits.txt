@@ -1,0 +1,133 @@
+# slug: fruits
+# name_en: Fruits
+# name_ms: Buah-buahan
+# desc_en: Fruits and berries
+# desc_ms: Buah-buahan dan beri
+# aliases_en: fruit
+# aliases_ms: buah
+# icon: nutrition
+[en]
+Apple
+Apricot
+Avocado
+Banana
+Blackberry
+Blackcurrant
+Blueberry
+Breadfruit
+Cantaloupe
+Carambola | Star Fruit
+Cherry
+Coconut
+Cranberry
+Currant
+Custard Apple
+Date
+Dragon Fruit | Pitaya
+Durian
+Elderberry
+Fig
+Gooseberry
+Grape
+Grapefruit
+Guava
+Honeydew
+Jackfruit
+Jambu
+Kiwi | Kiwifruit
+Kumquat
+Langsat
+Lemon
+Lime
+Longan
+Loquat
+Lychee | Litchi
+Mandarin
+Mango
+Mangosteen
+Melon
+Mulberry
+Nectarine
+Olive
+Orange
+Papaya
+Passion Fruit
+Peach
+Pear
+Persimmon
+Pineapple
+Plum
+Pomegranate
+Pomelo
+Prune
+Quince
+Raisin
+Rambutan
+Raspberry
+Salak | Snake Fruit
+Soursop
+Strawberry
+Tamarind
+Tangerine
+Ugli Fruit
+Watermelon
+Wolfberry | Goji Berry
+[ms]
+Anggur
+Belimbing
+Betik
+Cempedak
+Ciku
+Delima
+Duku
+Durian
+Epal
+Jambu Air
+Jambu Batu
+Kelapa
+Kiwi
+Kurma
+Laici
+Langsat
+Limau
+Limau Bali
+Limau Nipis
+Mangga
+Manggis
+Markisa
+Nanas
+Nangka
+Oren
+Pisang
+Plum
+Rambai
+Rambutan
+Salak
+Strawberi
+Sukun
+Tembikai
+Tin
+Kundang
+Mata Kucing
+Mempelam
+Pic
+Pir
+Bacang
+Buah Naga
+Ceri
+Kedondong
+Kuini
+Asam Jawa
+Sirsak | Durian Belanda
+Dokong
+Embacang
+Ketapang
+Kranberi
+Bluberi
+Aprikot
+Alpukat | Avokado
+Zaitun
+Kismis
+Petai
+Jering
+Kesemak

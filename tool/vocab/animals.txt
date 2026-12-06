@@ -1,0 +1,282 @@
+# slug: animals
+# name_en: Animals
+# name_ms: Haiwan
+# desc_en: Mammals, birds, reptiles, fish, insects and more
+# desc_ms: Mamalia, burung, reptilia, ikan, serangga dan lain-lain
+# aliases_en: animal, creature
+# aliases_ms: haiwan, binatang
+# icon: pets
+[en]
+Aardvark
+Albatross
+Alligator
+Alpaca
+Anaconda
+Ant
+Anteater
+Antelope
+Ape
+Armadillo
+Baboon
+Badger
+Bat
+Bear
+Beaver
+Bee
+Beetle
+Bison
+Boar
+Buffalo
+Butterfly
+Camel
+Canary
+Cat
+Caterpillar
+Centipede
+Chameleon
+Cheetah
+Chicken
+Chimpanzee
+Cobra
+Cockroach
+Cow
+Coyote
+Crab
+Crane
+Crocodile
+Crow
+Deer
+Dingo
+Dog
+Dolphin
+Donkey
+Dove
+Dragonfly
+Duck
+Eagle
+Eel
+Elephant
+Elk
+Emu
+Falcon
+Ferret
+Flamingo
+Fly
+Fox
+Frog
+Gazelle
+Gecko
+Gibbon
+Giraffe
+Goat
+Goose
+Gorilla
+Grasshopper
+Hamster
+Hare
+Hawk
+Hedgehog
+Heron
+Hippopotamus | Hippo
+Hornbill
+Horse
+Hyena
+Ibis
+Iguana
+Impala
+Jackal
+Jaguar
+Jellyfish
+Kangaroo
+Kingfisher
+Kiwi
+Koala
+Komodo Dragon
+Ladybird | Ladybug
+Lemur
+Leopard
+Lion
+Lizard
+Llama
+Lobster
+Macaw
+Magpie
+Mallard
+Manatee
+Meerkat
+Mole
+Mongoose
+Monkey
+Moose
+Mosquito
+Moth
+Mouse
+Mule
+Narwhal
+Newt
+Nightingale
+Octopus
+Okapi
+Orangutan
+Ostrich
+Otter
+Owl
+Ox
+Oyster
+Panda
+Pangolin
+Panther
+Parrot
+Peacock
+Pelican
+Penguin
+Pig
+Pigeon
+Platypus
+Porcupine
+Puma
+Python
+Quail
+Rabbit
+Raccoon
+Rat
+Raven
+Reindeer
+Rhinoceros | Rhino
+Salmon
+Scorpion
+Seal
+Shark
+Sheep
+Shrimp
+Skunk
+Sloth
+Snail
+Snake
+Sparrow
+Spider
+Squid
+Squirrel
+Starfish
+Stork
+Swan
+Tapir
+Tiger
+Toad
+Tortoise
+Toucan
+Turkey
+Turtle
+Urchin
+Vulture
+Walrus
+Wasp
+Weasel
+Whale
+Wolf
+Wombat
+Woodpecker
+Worm
+Yak
+Zebra
+[ms]
+Angsa
+Anjing
+Arnab
+Ayam
+Badak
+Bangau
+Babi
+Belalang
+Beluncas
+Beruang
+Beruk
+Biawak
+Biri-Biri | Bebiri
+Buaya
+Burung
+Burung Hantu
+Cacing
+Cicak
+Cicak Tokek | Tokek
+Gajah
+Helang
+Harimau
+Ikan
+Ikan Paus | Paus
+Ikan Yu | Yu
+Itik
+Jerung
+Kala Jengking
+Kambing
+Kancil
+Kanggaru
+Katak
+Kelawar
+Kerbau
+Kera
+Kijang
+Kucing
+Kuda
+Kuda Belang
+Kumbang
+Kupu-Kupu
+Kura-Kura
+Labah-Labah
+Lalat
+Landak
+Lebah
+Lembu
+Lipas
+Lipan
+Luak
+Monyet
+Musang
+Nyamuk
+Orang Utan
+Pelanduk
+Penyu
+Rama-Rama
+Rusa
+Semut
+Siput
+Singa
+Sotong
+Tapir
+Tenggiling
+Tikus
+Tupai
+Udang
+Ular
+Ular Sawa
+Unta
+Zirafah
+Burung Merak | Merak
+Burung Kakak Tua | Kakak Tua
+Burung Enggang | Enggang
+Burung Pipit | Pipit
+Burung Gagak | Gagak
+Ketam
+Kijang Emas
+Kambing Gurun
+Pari
+Obor-Obor
+Panda
+Serigala
+Belut
+Dugong
+Seladang
+Harimau Bintang
+Beruang Madu
+Kongkang
+Puyuh
+Merpati
+Kenari
+Ayam Belanda
+Badak Sumbu
+Koala
+Zebra
+Cengkerik
+Pepijat
+Kutu
+Anai-Anai

@@ -1,0 +1,133 @@
+# slug: vegetables
+# name_en: Vegetables
+# name_ms: Sayur-sayuran
+# desc_en: Vegetables, herbs and greens
+# desc_ms: Sayur-sayuran, herba dan ulam
+# aliases_en: vegetable, veggie
+# aliases_ms: sayur, sayuran
+# icon: eco
+[en]
+Artichoke
+Arugula | Rocket
+Asparagus
+Aubergine | Eggplant | Brinjal
+Bamboo Shoot
+Basil
+Bean
+Bean Sprout
+Beetroot | Beet
+Bell Pepper | Capsicum
+Bitter Gourd | Bitter Melon
+Bok Choy | Pak Choi
+Broccoli
+Brussels Sprout
+Cabbage
+Carrot
+Cassava
+Cauliflower
+Celery
+Chard
+Chickpea
+Chilli | Chili
+Chive
+Coriander | Cilantro
+Corn | Maize
+Cucumber
+Daikon
+Dill
+Edamame
+Endive
+Fennel
+Garlic
+Ginger
+Green Bean
+Kale
+Kangkung
+Kohlrabi
+Leek
+Lentil
+Lettuce
+Mint
+Mushroom
+Mustard Green
+Okra | Ladies Finger
+Onion
+Parsley
+Parsnip
+Pea
+Potato
+Pumpkin
+Radish
+Rhubarb
+Shallot
+Spinach
+Spring Onion | Scallion
+Squash
+Sweet Potato
+Taro
+Tomato
+Turnip
+Wasabi
+Water Chestnut
+Watercress
+Yam
+Zucchini | Courgette
+[ms]
+Bawang
+Bawang Merah
+Bawang Putih
+Bayam
+Bendi
+Brokoli
+Cendawan
+Cili
+Daun Bawang
+Daun Kari
+Daun Ketumbar
+Halia
+Kacang Bendi
+Kacang Buncis | Buncis
+Kacang Panjang
+Kacang Pis
+Kailan
+Kangkung
+Kentang
+Keledek
+Kobis
+Kubis
+Kunyit
+Labu
+Lada
+Lada Benggala | Capsicum
+Lobak
+Lobak Merah
+Lobak Putih
+Pegaga
+Peria
+Petola
+Pucuk Paku
+Rebung
+Saderi
+Sawi
+Serai
+Taugeh
+Terung
+Timun
+Tomato
+Ubi
+Ubi Kayu
+Ulam Raja
+Jagung
+Kacang Botol
+Kacang Soya
+Kembang Kol | Bunga Kubis
+Asparagus
+Lengkuas
+Pucuk Ubi
+Salad
+Selom
+Kesum
+Pudina
+Petai
+Keladi
+Bayam Brazil

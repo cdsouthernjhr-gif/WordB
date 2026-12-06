@@ -1,0 +1,195 @@
+# slug: occupations
+# name_en: Occupations
+# name_ms: Pekerjaan
+# desc_en: Jobs and professions
+# desc_ms: Pekerjaan dan profesion
+# aliases_en: job, profession, occupation
+# aliases_ms: pekerjaan, kerjaya
+# icon: work
+[en]
+Accountant
+Actor
+Actress
+Architect
+Artist
+Astronaut
+Athlete
+Author
+Baker
+Banker
+Barber
+Bartender
+Biologist
+Blacksmith
+Bricklayer
+Builder
+Butcher
+Captain
+Carpenter
+Cashier
+Chef
+Chemist
+Cleaner
+Clerk
+Coach
+Cook
+Dancer
+Dentist
+Designer
+Detective
+Developer
+Doctor
+Driver
+Economist
+Editor
+Electrician
+Engineer
+Farmer
+Firefighter | Fireman
+Fisherman
+Florist
+Gardener
+Geologist
+Guard
+Guide
+Hairdresser
+Imam
+Investor
+Janitor
+Jeweler | Jeweller
+Journalist
+Judge
+Lawyer
+Lecturer
+Librarian
+Lifeguard
+Locksmith
+Magician
+Manager
+Mechanic
+Midwife
+Miner
+Musician
+Nanny
+Nurse
+Optician
+Painter
+Paramedic
+Pharmacist
+Photographer
+Physicist
+Pilot
+Plumber
+Poet
+Police Officer | Policeman
+Politician
+Postman | Mail Carrier
+Professor
+Programmer
+Psychologist
+Receptionist
+Reporter
+Sailor
+Salesman | Salesperson
+Scientist
+Secretary
+Singer
+Soldier
+Surgeon
+Tailor
+Teacher
+Technician
+Translator
+Tutor
+Veterinarian | Vet
+Waiter
+Waitress
+Welder
+Writer
+Zookeeper
+[ms]
+Akauntan
+Angkasawan
+Arkitek
+Askar
+Bidan
+Bomba | Ahli Bomba
+Buruh
+Cikgu | Guru
+Doktor
+Doktor Gigi
+Editor
+Pemandu
+Pembantu Rumah
+Pembuat Roti
+Pengawal Keselamatan | Pengawal
+Penghantar Surat | Posmen
+Pengurus
+Penjahit
+Penjual
+Penulis
+Penyanyi
+Penari
+Penterjemah
+Penyiar
+Peguam
+Pelakon
+Pelukis
+Pemain Bola
+Pensyarah
+Pereka
+Petani
+Pegawai
+Peniaga
+Pustakawan
+Polis
+Pilot | Juruterbang
+Saintis
+Setiausaha
+Tukang Cukur
+Tukang Kayu
+Tukang Masak
+Tukang Paip
+Tukang Kebun
+Tukang Jahit
+Tukang Besi
+Tukang Gunting
+Wartawan
+Jurutera
+Jururawat
+Juruwang
+Jurugambar
+Jurulatih
+Juruteknik
+Juruelektrik
+Jurumudi
+Hakim
+Imam
+Ustaz
+Ustazah
+Nelayan
+Mekanik
+Ahli Farmasi
+Ahli Sihir
+Ahli Politik
+Ahli Sains
+Ahli Muzik
+Penternak
+Pekebun
+Pelayan
+Kerani
+Pembersih
+Pengawal Pantai
+Pemadam Kebakaran
+Doktor Haiwan
+Kapten
+Pemain Muzik
+Pengacara
+Pengarah
+Penilai
+Usahawan
+Tentera
+Pelaut
+Pelombong
+Pendakwah
+Perunding

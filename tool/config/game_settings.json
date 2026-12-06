@@ -1,0 +1,12 @@
+{
+  "min_players": {"value": 2, "description": "Minimum active players to start a multiplayer game"},
+  "presence_timeout_seconds": {"value": 45, "description": "A player without a heartbeat for this long is not eligible for a new round"},
+  "host_timeout_seconds": {"value": 30, "description": "Host without a heartbeat for this long is replaced automatically"},
+  "round_lead_in_seconds": {"value": 3, "description": "Countdown shown before answers are accepted"},
+  "submission_grace_ms": {"value": 500, "description": "Network grace after the server deadline; later answers are rejected"},
+  "dispute_window_seconds": {"value": 60, "description": "How long after results players may dispute answers"},
+  "max_disputes_per_round": {"value": 3, "description": "Anti-spam: disputes one player may raise per round"},
+  "auto_advance_seconds": {"value": 20, "description": "After results, any member may advance if the host has not"},
+  "min_words_per_letter": {"value": 3, "description": "Letter picker prefers letters with at least this many category answers"},
+  "room_idle_expiry_minutes": {"value": 120, "description": "Idle rooms expire after this many minutes"}
+}

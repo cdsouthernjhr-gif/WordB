@@ -1,0 +1,118 @@
+# slug: tools
+# name_en: Tools
+# name_ms: Alatan
+# desc_en: Hand tools, power tools and equipment
+# desc_ms: Alatan tangan, alatan kuasa dan peralatan
+# aliases_en: tool, equipment
+# aliases_ms: alat, alatan, perkakas
+# icon: handyman
+[en]
+Anvil
+Awl
+Axe | Ax
+Bolt Cutter
+Brush
+Caliper
+Chainsaw
+Chisel
+Clamp
+Compass
+Crowbar
+Drill
+File
+Funnel
+Grinder
+Hacksaw
+Hammer
+Hatchet
+Hoe
+Jack
+Jigsaw
+Ladder
+Level | Spirit Level
+Mallet
+Measuring Tape | Tape Measure
+Multimeter
+Nail Gun
+Paintbrush
+Pickaxe
+Pitchfork
+Plane
+Pliers
+Plunger
+Rake
+Rasp
+Ratchet
+Router
+Sander
+Saw
+Scissors
+Scraper
+Screwdriver
+Shears
+Shovel
+Sickle
+Sledgehammer
+Soldering Iron
+Spade
+Spanner | Wrench
+Spatula
+Stapler
+Tongs
+Torch
+Trowel
+Tweezers
+Utility Knife
+Vice | Vise
+Wheelbarrow
+Wire Cutter
+[ms]
+Angkup
+Beliung
+Berus
+Cangkul
+Corong
+Gergaji
+Gergaji Besi
+Gerudi
+Gunting
+Kapak
+Kikir
+Kunci Skru
+Lading
+Parang
+Pahat
+Pemutar Skru
+Penyapu
+Penyepit
+Penukul | Tukul
+Pengetam
+Pembaris
+Pisau
+Playar
+Pita Pengukur
+Sabit
+Sekop
+Spana
+Sudip
+Tangga
+Tukul Besi
+Kereta Sorong
+Pengapit
+Pencungkil
+Penggali
+Pemotong Rumput
+Mesin Gerudi
+Mesin Rumput
+Penimbang
+Pisau Lipat
+Jangka Sudut
+Jangka Lukis
+Gunting Dahan
+Kapak Kecil
+Penebuk
+Cungkil
+Penggaru | Garu
+Pengukur
+Penetak
+Kunci Paip

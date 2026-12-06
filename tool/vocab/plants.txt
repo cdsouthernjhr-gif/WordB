@@ -1,0 +1,139 @@
+# slug: plants
+# name_en: Plants
+# name_ms: Tumbuhan
+# desc_en: Trees, flowers, shrubs and other plants
+# desc_ms: Pokok, bunga, pokok renek dan tumbuhan lain
+# aliases_en: plant, tree, flower
+# aliases_ms: tumbuhan, pokok, bunga
+# icon: local_florist
+[en]
+Acacia
+Aloe Vera | Aloe
+Bamboo
+Banyan
+Begonia
+Birch
+Bonsai
+Bougainvillea
+Cactus
+Camellia
+Carnation
+Cedar
+Chrysanthemum
+Clover
+Coconut Palm
+Cotton
+Daffodil
+Dahlia
+Daisy
+Dandelion
+Elm
+Eucalyptus
+Fern
+Fir
+Frangipani
+Geranium
+Ginseng
+Grass
+Hibiscus
+Holly
+Hyacinth
+Ivy
+Jasmine
+Lavender
+Lilac
+Lily
+Lotus
+Magnolia
+Mahogany
+Maple
+Marigold
+Mangrove
+Moss
+Oak
+Oil Palm
+Orchid
+Palm
+Pandan
+Pansy
+Peony
+Pine
+Poppy
+Rafflesia
+Rose
+Rubber Tree
+Sage
+Sandalwood
+Sequoia
+Sunflower
+Teak
+Thyme
+Tulip
+Violet
+Water Lily
+Willow
+Wisteria
+Yew
+Zinnia
+[ms]
+Anggerik | Orkid
+Bakau
+Buluh
+Bunga Kertas
+Bunga Matahari
+Bunga Raya
+Bunga Ros | Ros
+Cempaka
+Cendana
+Getah | Pokok Getah
+Jati
+Kaktus
+Kelapa Sawit | Sawit
+Kemboja
+Keembung
+Kenanga
+Kiambang
+Lalang
+Lidah Buaya
+Lumut
+Mawar
+Melati
+Melur
+Meranti
+Nipah
+Padi
+Paku Pakis | Pakis
+Pandan
+Pokok Ara | Ara
+Pokok Asam
+Pokok Bunga
+Pokok Kelapa
+Pokok Pinang | Pinang
+Pokok Pisang
+Pokok Mangga
+Rafflesia
+Rumput
+Rotan
+Semalu
+Seroja | Teratai
+Tanjung
+Tembusu
+Tongkat Ali
+Tulip
+Kenaf
+Halia
+Serai Wangi
+Cengal
+Belian
+Dedap
+Bunga Tahi Ayam
+Bunga Telang
+Keladi Bunga
+Mengkudu
+Pucuk Paku
+Nibong
+Pokok Kopi
+Pokok Teh
+Pokok Koko | Koko
+Jarak
+Kapas

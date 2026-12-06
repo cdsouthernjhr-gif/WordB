@@ -1,0 +1,99 @@
+# slug: drinks
+# name_en: Drinks
+# name_ms: Minuman
+# desc_en: Beverages hot and cold
+# desc_ms: Minuman panas dan sejuk
+# aliases_en: drink, beverage
+# aliases_ms: minuman
+# icon: local_cafe
+[en]
+Apple Juice
+Bubble Tea | Boba
+Buttermilk
+Cappuccino
+Chai
+Chocolate Milk
+Cider
+Coconut Water
+Coffee
+Cola
+Cordial
+Espresso
+Frappe
+Ginger Ale
+Ginger Tea
+Green Tea
+Hot Chocolate | Cocoa
+Iced Tea
+Juice
+Kefir
+Kombucha
+Latte
+Lemonade
+Lime Juice
+Lassi
+Macchiato
+Milk
+Milkshake
+Mineral Water
+Mocha
+Orange Juice
+Pina Colada
+Root Beer
+Smoothie
+Soda
+Soy Milk
+Sparkling Water
+Sports Drink
+Sugarcane Juice
+Tea
+Tomato Juice
+Tonic Water
+Water
+Yogurt Drink
+[ms]
+Air
+Air Bandung | Bandung
+Air Batu Campur | ABC
+Air Kelapa
+Air Limau
+Air Mineral
+Air Soya
+Air Tebu
+Air Sirap | Sirap
+Air Teh
+Air Kopi
+Barli
+Cendol
+Coklat Panas
+Jus
+Jus Epal
+Jus Oren
+Jus Tembikai
+Kopi
+Kopi O
+Kopi Tarik
+Kopi Ais
+Limau Ais
+Milo
+Neslo
+Nescafe
+Susu
+Susu Kambing
+Teh
+Teh Halia
+Teh Hijau
+Teh Ais
+Teh O
+Teh Tarik
+Teh Bunga
+Sirap Bandung
+Soda
+Smoothie
+Air Mata Kucing
+Laici Kang
+Sarsi
+Kopi Jantan
+Air Asam Jawa
+Air Kosong
+Susu Pisang

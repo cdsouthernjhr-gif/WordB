@@ -1,0 +1,36 @@
+# Supabase CLI project configuration for Word Battle (local development).
+project_id = "word-battle"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 17
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[realtime]
+enabled = true
+
+[auth]
+enabled = true
+site_url = "com.wordbattle.word_battle://login-callback"
+additional_redirect_urls = ["com.wordbattle.word_battle://login-callback"]
+jwt_expiry = 3600
+enable_signup = true
+# Guests can play multiplayer through anonymous sign-in.
+enable_anonymous_sign_ins = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true
+
+[functions.room-maintenance]
+verify_jwt = false

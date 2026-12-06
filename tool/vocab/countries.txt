@@ -1,0 +1,395 @@
+# slug: countries
+# name_en: Countries
+# name_ms: Negara
+# desc_en: Sovereign countries of the world
+# desc_ms: Negara-negara berdaulat di dunia
+# aliases_en: country, nation
+# aliases_ms: negara
+# icon: public
+[en]
+Afghanistan
+Albania
+Algeria
+Andorra
+Angola
+Antigua and Barbuda | Antigua
+Argentina
+Armenia
+Australia
+Austria
+Azerbaijan
+Bahamas | The Bahamas
+Bahrain
+Bangladesh
+Barbados
+Belarus
+Belgium
+Belize
+Benin
+Bhutan
+Bolivia
+Bosnia and Herzegovina | Bosnia
+Botswana
+Brazil
+Brunei | Brunei Darussalam
+Bulgaria
+Burkina Faso
+Burundi
+Cambodia
+Cameroon
+Canada
+Cape Verde | Cabo Verde
+Central African Republic
+Chad
+Chile
+China
+Colombia
+Comoros
+Congo | Republic of the Congo
+Costa Rica
+Croatia
+Cuba
+Cyprus
+Czech Republic | Czechia
+Democratic Republic of the Congo | DR Congo
+Denmark
+Djibouti
+Dominica
+Dominican Republic
+East Timor | Timor-Leste
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Eswatini | Swaziland
+Ethiopia
+Fiji
+Finland
+France
+Gabon
+Gambia
+Georgia
+Germany
+Ghana
+Greece
+Grenada
+Guatemala
+Guinea
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+Hungary
+Iceland
+India
+Indonesia
+Iran
+Iraq
+Ireland
+Israel
+Italy
+Ivory Coast | Cote d'Ivoire
+Jamaica
+Japan
+Jordan
+Kazakhstan
+Kenya
+Kiribati
+Kosovo
+Kuwait
+Kyrgyzstan
+Laos
+Latvia
+Lebanon
+Lesotho
+Liberia
+Libya
+Liechtenstein
+Lithuania
+Luxembourg
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Marshall Islands
+Mauritania
+Mauritius
+Mexico
+Micronesia
+Moldova
+Monaco
+Mongolia
+Montenegro
+Morocco
+Mozambique
+Myanmar | Burma
+Namibia
+Nauru
+Nepal
+Netherlands | Holland
+New Zealand
+Nicaragua
+Niger
+Nigeria
+North Korea
+North Macedonia | Macedonia
+Norway
+Oman
+Pakistan
+Palau
+Palestine
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Poland
+Portugal
+Qatar
+Romania
+Russia
+Rwanda
+Saint Kitts and Nevis
+Saint Lucia
+Saint Vincent and the Grenadines
+Samoa
+San Marino
+Sao Tome and Principe
+Saudi Arabia
+Senegal
+Serbia
+Seychelles
+Sierra Leone
+Singapore
+Slovakia
+Slovenia
+Solomon Islands
+Somalia
+South Africa
+South Korea | Korea
+South Sudan
+Spain
+Sri Lanka
+Sudan
+Suriname
+Sweden
+Switzerland
+Syria
+Taiwan
+Tajikistan
+Tanzania
+Thailand
+Togo
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkey | Turkiye
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+United Arab Emirates | UAE
+United Kingdom | UK | Britain | Great Britain
+United States | USA | United States of America | America
+Uruguay
+Uzbekistan
+Vanuatu
+Vatican City | Vatican
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+[ms]
+Afghanistan
+Albania
+Algeria
+Andorra
+Angola
+Antigua dan Barbuda | Antigua
+Argentina
+Armenia
+Australia
+Austria
+Azerbaijan
+Bahamas
+Bahrain
+Bangladesh
+Barbados
+Belarus
+Belgium
+Belize
+Benin
+Bhutan
+Bolivia
+Bosnia dan Herzegovina | Bosnia
+Botswana
+Brazil
+Brunei | Brunei Darussalam
+Bulgaria
+Burkina Faso
+Burundi
+Kemboja
+Kamerun
+Kanada
+Tanjung Verde
+Republik Afrika Tengah
+Chad
+Chile
+China
+Colombia
+Comoros
+Congo
+Costa Rica
+Croatia
+Cuba
+Cyprus
+Republik Czech | Czech
+Denmark
+Djibouti
+Dominica
+Republik Dominica
+Timor Leste
+Ecuador
+Mesir
+El Salvador
+Eritrea
+Estonia
+Eswatini
+Ethiopia
+Fiji
+Finland
+Perancis
+Gabon
+Gambia
+Georgia
+Jerman
+Ghana
+Greece
+Grenada
+Guatemala
+Guinea
+Guyana
+Haiti
+Honduras
+Hungary
+Iceland
+India
+Indonesia
+Iran
+Iraq
+Ireland
+Israel
+Itali
+Pantai Gading
+Jamaica
+Jepun
+Jordan
+Kazakhstan
+Kenya
+Kiribati
+Korea Selatan | Korea
+Korea Utara
+Kosovo
+Kuwait
+Kyrgyzstan
+Laos
+Latvia
+Lubnan
+Lesotho
+Liberia
+Libya
+Liechtenstein
+Lithuania
+Luxembourg
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Mauritania
+Mauritius
+Mexico
+Mikronesia
+Moldova
+Monaco
+Mongolia
+Montenegro
+Maghribi
+Mozambique
+Myanmar | Burma
+Namibia
+Nauru
+Nepal
+Belanda
+New Zealand
+Nicaragua
+Niger
+Nigeria
+Norway
+Oman
+Pakistan
+Palau
+Palestin
+Panama
+Papua New Guinea
+Paraguay
+Peru
+Filipina
+Poland
+Portugal
+Qatar
+Romania
+Rusia
+Rwanda
+Samoa
+San Marino
+Arab Saudi
+Senegal
+Serbia
+Seychelles
+Sierra Leone
+Singapura
+Slovakia
+Slovenia
+Kepulauan Solomon
+Somalia
+Afrika Selatan
+Sudan
+Sudan Selatan
+Sepanyol
+Sri Lanka
+Suriname
+Sweden
+Switzerland
+Syria
+Taiwan
+Tajikistan
+Tanzania
+Thailand | Siam
+Togo
+Tonga
+Trinidad dan Tobago
+Tunisia
+Turki
+Turkmenistan
+Tuvalu
+Uganda
+Ukraine
+Emiriah Arab Bersatu | UAE
+United Kingdom | UK | Britain
+Amerika Syarikat | Amerika | USA
+Uruguay
+Uzbekistan
+Vanuatu
+Vatican
+Venezuela
+Vietnam
+Yaman
+Zambia
+Zimbabwe

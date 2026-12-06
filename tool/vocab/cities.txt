@@ -1,0 +1,200 @@
+# slug: cities
+# name_en: Cities
+# name_ms: Bandar
+# desc_en: Cities and major towns around the world
+# desc_ms: Bandar raya dan bandar utama di seluruh dunia
+# aliases_en: city, town
+# aliases_ms: bandar, bandaraya
+# icon: location_city
+[en,ms]
+Alor Setar | Alor Star
+Ampang
+Bangi
+Batu Pahat
+Bentong
+Bintulu
+Butterworth
+Cyberjaya
+George Town | Georgetown
+Ipoh
+Johor Bahru | JB
+Kajang
+Kangar
+Keningau
+Klang
+Kota Bharu
+Kota Kinabalu | KK
+Kuala Lumpur | KL
+Kuala Terengganu
+Kuantan
+Kuching
+Kulai
+Lahad Datu
+Langkawi
+Melaka | Malacca
+Miri
+Muar
+Nilai
+Petaling Jaya | PJ
+Port Dickson
+Putrajaya
+Rawang
+Sandakan
+Selayang
+Semenyih
+Seremban
+Shah Alam
+Sibu
+Seri Iskandar
+Subang Jaya
+Sungai Petani
+Taiping
+Tawau
+Teluk Intan
+Temerloh
+Abu Dhabi
+Accra
+Adelaide
+Amsterdam
+Ankara
+Athens
+Atlanta
+Auckland
+Baghdad
+Bandung
+Bangkok
+Barcelona
+Beijing
+Beirut
+Berlin
+Bogota
+Boston
+Brisbane
+Brussels
+Bucharest
+Budapest
+Buenos Aires
+Busan
+Cairo
+Calgary
+Canberra
+Cape Town
+Caracas
+Casablanca
+Chennai
+Chicago
+Chittagong
+Copenhagen
+Dakar
+Dallas
+Damascus
+Delhi | New Delhi
+Denpasar
+Detroit
+Dhaka
+Doha
+Dubai
+Dublin
+Edinburgh
+Florence
+Frankfurt
+Geneva
+Glasgow
+Guangzhou
+Hanoi
+Havana
+Helsinki
+Hiroshima
+Ho Chi Minh City | Saigon
+Hong Kong
+Honolulu
+Houston
+Hyderabad
+Istanbul
+Jakarta
+Jeddah
+Jerusalem
+Johannesburg
+Kabul
+Karachi
+Kathmandu
+Kiev | Kyiv
+Kolkata | Calcutta
+Kyoto
+Lagos
+Lahore
+Las Vegas
+Lima
+Lisbon
+Liverpool
+London
+Los Angeles | LA
+Lyon
+Madrid
+Makkah | Mecca
+Manchester
+Manila
+Marseille
+Medan
+Madinah | Medina
+Melbourne
+Mexico City
+Miami
+Milan
+Montreal
+Moscow
+Mumbai | Bombay
+Munich
+Muscat
+Nagoya
+Nairobi
+Naples
+New York
+Nice
+Osaka
+Oslo
+Ottawa
+Paris
+Perth
+Philadelphia
+Phnom Penh
+Prague
+Pyongyang
+Quebec City
+Riyadh
+Rio de Janeiro | Rio
+Rome
+Rotterdam
+San Francisco
+Santiago
+Sao Paulo
+Sapporo
+Seattle
+Seoul
+Shanghai
+Shenzhen
+Singapore | Singapura
+Stockholm
+Surabaya
+Sydney
+Taipei
+Tashkent
+Tehran
+Tel Aviv
+Tokyo
+Toronto
+Tunis
+Ulaanbaatar
+Vancouver
+Venice
+Vienna
+Vientiane
+Warsaw
+Washington
+Wellington
+Wuhan
+Xian
+Yangon | Rangoon
+Yokohama
+Zagreb
+Zurich

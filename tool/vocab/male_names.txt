@@ -1,0 +1,134 @@
+# slug: male_names
+# name_en: Male Names
+# name_ms: Nama Lelaki
+# desc_en: Common male first names (Malaysian and international)
+# desc_ms: Nama lelaki yang biasa (Malaysia dan antarabangsa)
+# aliases_en: boy name, male name
+# aliases_ms: nama lelaki
+# icon: man
+[en,ms]
+Aaron
+Abdullah
+Abu
+Adam
+Adib
+Adrian
+Afiq
+Ahmad
+Aiman
+Akmal
+Alex | Alexander
+Ali
+Aliff
+Amir
+Amirul
+Andrew
+Anthony
+Anuar
+Arif
+Arjun
+Ashraf
+Azlan
+Azman
+Badrul
+Benjamin | Ben
+Brian
+Chandra
+Charles
+Chris | Christopher
+Daniel
+Danish
+David
+Dinesh
+Edward
+Eric
+Ethan
+Faiz
+Faris
+Farhan
+Fauzi
+Firdaus
+Francis
+Ganesh
+George
+Hafiz
+Haikal
+Hakim
+Hamzah
+Haris
+Harith
+Harry
+Hasan | Hassan
+Henry
+Hisyam
+Husin | Hussein
+Ibrahim
+Ikhwan
+Irfan
+Isaac
+Iskandar
+Ismail
+Izzat
+Jack
+Jacob
+Jamal
+James
+Jason
+Jeffrey
+John
+Jonathan
+Joseph
+Joshua
+Kamal
+Kevin
+Khairul
+Kumar
+Lee
+Luqman
+Mahmud
+Mark
+Mazlan
+Michael
+Mohamad | Muhammad | Mohammad | Mohd
+Muthu
+Naim
+Najib
+Nathan
+Nicholas
+Noah
+Omar | Umar
+Oscar
+Patrick
+Paul
+Peter
+Qayyum
+Rahman
+Rajesh
+Ramli
+Rashid
+Razak
+Richard
+Rizal
+Robert
+Ryan
+Safwan
+Salleh
+Samuel
+Shafiq
+Shahrul
+Sulaiman
+Syafiq
+Syahmi
+Thomas
+Tony
+Uzair
+Victor
+Vincent
+Wan
+Wei Ming
+William
+Yusof | Yusuf
+Zaid
+Zainal
+Zakaria
+Zulkifli
