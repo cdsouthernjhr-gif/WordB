@@ -30,17 +30,21 @@ void main() {
     });
 
     test('duplicate group never divides the full score', () {
-      final s = multiplayerRoundScores(eligiblePlayers: 10, answers: [
-        for (var i = 0; i < 10; i++) RoundAnswerInput(playerId: '$i', isValid: true, identity: 'same'),
-      ]);
+      final s = multiplayerRoundScores(
+        eligiblePlayers: 10,
+        answers: [for (var i = 0; i < 10; i++) RoundAnswerInput(playerId: '$i', isValid: true, identity: 'same')],
+      );
       expect(s.values.toSet(), {1});
     });
 
     test('invalid answers do not form duplicate groups with valid ones', () {
-      final s = multiplayerRoundScores(eligiblePlayers: 5, answers: const [
-        RoundAnswerInput(playerId: 'a', isValid: true, identity: 'x'),
-        RoundAnswerInput(playerId: 'b', isValid: false, identity: 'x'),
-      ]);
+      final s = multiplayerRoundScores(
+        eligiblePlayers: 5,
+        answers: const [
+          RoundAnswerInput(playerId: 'a', isValid: true, identity: 'x'),
+          RoundAnswerInput(playerId: 'b', isValid: false, identity: 'x'),
+        ],
+      );
       expect(s['a'], 5);
       expect(s['b'], 0);
     });
@@ -48,9 +52,18 @@ void main() {
 
   group('single player scoring', () {
     test('10 base points per word, difficulty multipliers', () {
-      expect(const SinglePlayerScore(confirmedWords: 3, provisionalWords: 0, difficulty: Difficulty.easy).finalScore, 30);
-      expect(const SinglePlayerScore(confirmedWords: 3, provisionalWords: 0, difficulty: Difficulty.normal).finalScore, 38);
-      expect(const SinglePlayerScore(confirmedWords: 3, provisionalWords: 0, difficulty: Difficulty.hard).finalScore, 45);
+      expect(
+        const SinglePlayerScore(confirmedWords: 3, provisionalWords: 0, difficulty: Difficulty.easy).finalScore,
+        30,
+      );
+      expect(
+        const SinglePlayerScore(confirmedWords: 3, provisionalWords: 0, difficulty: Difficulty.normal).finalScore,
+        38,
+      );
+      expect(
+        const SinglePlayerScore(confirmedWords: 3, provisionalWords: 0, difficulty: Difficulty.hard).finalScore,
+        45,
+      );
     });
 
     test('base, multiplier and final are separate', () {

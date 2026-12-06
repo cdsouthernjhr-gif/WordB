@@ -18,8 +18,7 @@ import 'package:word_battle/core/text/word_normalizer.dart';
 
 const _namespace = '6f1f9c3e-8b7a-4f43-9b51-2e9a0f6d1c11';
 
-String categoryIdForSlug(String slug) =>
-    const Uuid().v5(_namespace, 'wordbattle:category:$slug');
+String categoryIdForSlug(String slug) => const Uuid().v5(_namespace, 'wordbattle:category:$slug');
 
 class _Entry {
   _Entry(this.word, this.aliases);
@@ -86,28 +85,21 @@ _Category _parse(File file) {
 
 String _sql(String s) => "'${s.replaceAll("'", "''")}'";
 
-String _sqlArray(List<String> items) =>
-    items.isEmpty ? "'{}'::text[]" : 'array[${items.map(_sql).join(', ')}]::text[]';
+String _sqlArray(List<String> items) => items.isEmpty ? "'{}'::text[]" : 'array[${items.map(_sql).join(', ')}]::text[]';
 
-List<String> _list(String? csv) =>
-    (csv ?? '').split(',').map((s) => s.trim()).where((s) => s.isNotEmpty).toList();
+List<String> _list(String? csv) => (csv ?? '').split(',').map((s) => s.trim()).where((s) => s.isNotEmpty).toList();
 
 void main() {
   final root = Directory.current.path;
   final version = int.parse(File('$root/tool/vocab/VERSION').readAsStringSync().trim());
-  final files = Directory('$root/tool/vocab')
-      .listSync()
-      .whereType<File>()
-      .where((f) => f.path.endsWith('.txt'))
-      .toList()
-    ..sort((a, b) => a.path.compareTo(b.path));
+  final files =
+      Directory('$root/tool/vocab').listSync().whereType<File>().where((f) => f.path.endsWith('.txt')).toList()
+        ..sort((a, b) => a.path.compareTo(b.path));
 
   final categories = files.map(_parse).toList();
-  final profiles = jsonDecode(File('$root/tool/config/letter_profiles.json').readAsStringSync())
-      as Map<String, dynamic>
+  final profiles = jsonDecode(File('$root/tool/config/letter_profiles.json').readAsStringSync()) as Map<String, dynamic>
     ..remove('_comment');
-  final settings =
-      jsonDecode(File('$root/tool/config/game_settings.json').readAsStringSync()) as Map<String, dynamic>;
+  final settings = jsonDecode(File('$root/tool/config/game_settings.json').readAsStringSync()) as Map<String, dynamic>;
 
   // ---------------------------------------------------------------- asset JSON
   var wordCount = 0;
@@ -134,12 +126,7 @@ void main() {
     });
   }
   final checksum = sha256.convert(utf8.encode(jsonEncode(catJson))).toString();
-  final asset = {
-    'version': version,
-    'checksum': checksum,
-    'word_count': wordCount,
-    'categories': catJson,
-  };
+  final asset = {'version': version, 'checksum': checksum, 'word_count': wordCount, 'categories': catJson};
   Directory('$root/assets/dictionaries').createSync(recursive: true);
   Directory('$root/assets/config').createSync(recursive: true);
   File('$root/assets/dictionaries/vocabulary.json').writeAsStringSync(jsonEncode(asset));
@@ -157,9 +144,11 @@ void main() {
   sql.writeln('-- Game settings');
   settings.forEach((key, value) {
     final m = value as Map<String, dynamic>;
-    sql.writeln('insert into public.game_settings(key, value, description) values '
-        '(${_sql(key)}, ${_sql(jsonEncode(m['value']))}::jsonb, ${_sql(m['description'] as String)}) '
-        'on conflict (key) do update set value = excluded.value, description = excluded.description;');
+    sql.writeln(
+      'insert into public.game_settings(key, value, description) values '
+      '(${_sql(key)}, ${_sql(jsonEncode(m['value']))}::jsonb, ${_sql(m['description'] as String)}) '
+      'on conflict (key) do update set value = excluded.value, description = excluded.description;',
+    );
   });
 
   sql
@@ -168,11 +157,13 @@ void main() {
   profiles.forEach((lang, byDiff) {
     (byDiff as Map<String, dynamic>).forEach((diff, p) {
       final m = p as Map<String, dynamic>;
-      sql.writeln('insert into public.letter_profiles(language, difficulty, weights, disabled_letters) values '
-          '(${_sql(lang)}, ${_sql(diff)}, ${_sql(jsonEncode(m['weights']))}::jsonb, '
-          '${_sqlArray((m['disabled'] as List).cast<String>())}) '
-          'on conflict (language, difficulty) do update set weights = excluded.weights, '
-          'disabled_letters = excluded.disabled_letters;');
+      sql.writeln(
+        'insert into public.letter_profiles(language, difficulty, weights, disabled_letters) values '
+        '(${_sql(lang)}, ${_sql(diff)}, ${_sql(jsonEncode(m['weights']))}::jsonb, '
+        '${_sqlArray((m['disabled'] as List).cast<String>())}) '
+        'on conflict (language, difficulty) do update set weights = excluded.weights, '
+        'disabled_letters = excluded.disabled_letters;',
+      );
     });
   });
 
@@ -180,23 +171,27 @@ void main() {
     ..writeln()
     ..writeln('-- Default categories');
   for (final c in catJson) {
-    sql.writeln('insert into public.categories(id, slug, is_default, visibility, name_en, name_ms, '
-        'description_en, description_ms, aliases, languages, icon) values ('
-        '${_sql(c['id'] as String)}, ${_sql(c['slug'] as String)}, true, \'public\', '
-        '${_sql(c['name_en'] as String)}, ${_sql(c['name_ms'] as String)}, '
-        '${_sql(c['description_en'] as String)}, ${_sql(c['description_ms'] as String)}, '
-        '${_sqlArray((c['aliases'] as List).cast<String>())}, ${_sqlArray((c['languages'] as List).cast<String>())}, '
-        '${_sql(c['icon'] as String)}) on conflict (id) do update set '
-        'name_en = excluded.name_en, name_ms = excluded.name_ms, description_en = excluded.description_en, '
-        'description_ms = excluded.description_ms, aliases = excluded.aliases, languages = excluded.languages, '
-        'icon = excluded.icon, is_active = true, archived_at = null, deleted_at = null;');
+    sql.writeln(
+      'insert into public.categories(id, slug, is_default, visibility, name_en, name_ms, '
+      'description_en, description_ms, aliases, languages, icon) values ('
+      '${_sql(c['id'] as String)}, ${_sql(c['slug'] as String)}, true, \'public\', '
+      '${_sql(c['name_en'] as String)}, ${_sql(c['name_ms'] as String)}, '
+      '${_sql(c['description_en'] as String)}, ${_sql(c['description_ms'] as String)}, '
+      '${_sqlArray((c['aliases'] as List).cast<String>())}, ${_sqlArray((c['languages'] as List).cast<String>())}, '
+      '${_sql(c['icon'] as String)}) on conflict (id) do update set '
+      'name_en = excluded.name_en, name_ms = excluded.name_ms, description_en = excluded.description_en, '
+      'description_ms = excluded.description_ms, aliases = excluded.aliases, languages = excluded.languages, '
+      'icon = excluded.icon, is_active = true, archived_at = null, deleted_at = null;',
+    );
   }
 
   sql
     ..writeln()
     ..writeln('-- Default vocabulary (replaced wholesale for default categories)')
-    ..writeln('delete from public.category_words where category_id in '
-        '(select id from public.categories where is_default);');
+    ..writeln(
+      'delete from public.category_words where category_id in '
+      '(select id from public.categories where is_default);',
+    );
   for (final c in catJson) {
     final id = c['id'] as String;
     final words = c['words'] as Map<String, List<List<String>>>;
@@ -209,8 +204,10 @@ void main() {
         }
       }
       sql
-        ..writeln('insert into public.category_words(category_id, language, word, canonical, is_alias, '
-            'dictionary_version) values')
+        ..writeln(
+          'insert into public.category_words(category_id, language, word, canonical, is_alias, '
+          'dictionary_version) values',
+        )
         ..writeln('${rows.join(',\n')};');
     });
   }
@@ -219,10 +216,12 @@ void main() {
     ..writeln()
     ..writeln('-- Dictionary version')
     ..writeln('update public.dictionary_versions set is_current = false where is_current and version <> $version;')
-    ..writeln('insert into public.dictionary_versions(version, word_count, checksum, notes, is_current) values '
-        "($version, $wordCount, ${_sql(checksum)}, 'Default curated vocabulary', true) "
-        'on conflict (version) do update set word_count = excluded.word_count, checksum = excluded.checksum, '
-        'is_current = true;')
+    ..writeln(
+      'insert into public.dictionary_versions(version, word_count, checksum, notes, is_current) values '
+      "($version, $wordCount, ${_sql(checksum)}, 'Default curated vocabulary', true) "
+      'on conflict (version) do update set word_count = excluded.word_count, checksum = excluded.checksum, '
+      'is_current = true;',
+    )
     ..writeln()
     ..writeln('commit;');
   File('$root/supabase/seed.sql').writeAsStringSync(sql.toString());

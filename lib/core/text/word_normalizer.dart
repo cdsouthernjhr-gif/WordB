@@ -37,9 +37,7 @@ final Map<int, String> _foldMap = () {
   final from = _foldFrom.runes.toList();
   final to = _foldTo.runes.toList();
   assert(from.length == to.length, 'fold tables must have equal length');
-  return {
-    for (var i = 0; i < from.length; i++) from[i]: String.fromCharCode(to[i]),
-  };
+  return {for (var i = 0; i < from.length; i++) from[i]: String.fromCharCode(to[i])};
 }();
 
 /// Display form: quotes/dashes unified, invisible characters removed,
@@ -93,10 +91,7 @@ String matchKey(String? input) {
         buffer.writeCharCode(rune);
     }
   }
-  return buffer
-      .toString()
-      .replaceAll(RegExp(r' +'), ' ')
-      .trim();
+  return buffer.toString().replaceAll(RegExp(r' +'), ' ').trim();
 }
 
 final RegExp _allowedKey = RegExp(r'^[a-z][a-z0-9 &]*$');
@@ -105,5 +100,4 @@ final RegExp _allowedKey = RegExp(r'^[a-z][a-z0-9 &]*$');
 const int maxAnswerKeyLength = 40;
 
 /// Whether a match key contains only characters a word may contain.
-bool isWellFormedKey(String key) =>
-    key.length <= maxAnswerKeyLength && _allowedKey.hasMatch(key);
+bool isWellFormedKey(String key) => key.length <= maxAnswerKeyLength && _allowedKey.hasMatch(key);

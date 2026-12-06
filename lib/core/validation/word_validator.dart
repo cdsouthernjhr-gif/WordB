@@ -58,13 +58,13 @@ class WordValidator {
     final normalized = normalizeWord(raw);
     final key = matchKey(raw);
     ValidationResult result(AnswerStatus status, {String? canonical, String? categoryId}) => ValidationResult(
-          status: status,
-          raw: raw,
-          normalized: normalized,
-          key: key,
-          canonicalKey: canonical,
-          categoryId: categoryId,
-        );
+      status: status,
+      raw: raw,
+      normalized: normalized,
+      key: key,
+      canonicalKey: canonical,
+      categoryId: categoryId,
+    );
 
     if (key.isEmpty) return result(AnswerStatus.empty);
     if (!isWellFormedKey(key)) return result(AnswerStatus.malformed);

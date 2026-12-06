@@ -47,8 +47,7 @@ class SinglePlayerConfig {
     if (categoryMode == CategoryMode.single && categoryIds.length != 1) return 'single_needs_one';
     final s = duration.inSeconds;
     if (s < minDurationSeconds || s > maxDurationSeconds) return 'invalid_duration';
-    if (letterMode == LetterMode.perRound &&
-        (miniRoundDuration.inSeconds < 5 || miniRoundDuration >= duration)) {
+    if (letterMode == LetterMode.perRound && (miniRoundDuration.inSeconds < 5 || miniRoundDuration >= duration)) {
       return 'invalid_mini_round';
     }
     if (disabledLetters.length >= alphabet.length) return 'all_letters_disabled';
@@ -115,10 +114,10 @@ class SinglePlayerEngine {
     Uuid? uuid,
     List<LetterSpan>? restoredSpans,
     List<SessionAnswer>? restoredAnswers,
-  })  : sessionId = sessionId ?? (uuid ?? const Uuid()).v4(),
-        _uuid = uuid ?? const Uuid(),
-        _random = random ?? Random.secure(),
-        _validator = WordValidator(vocabulary) {
+  }) : sessionId = sessionId ?? (uuid ?? const Uuid()).v4(),
+       _uuid = uuid ?? const Uuid(),
+       _random = random ?? Random.secure(),
+       _validator = WordValidator(vocabulary) {
     _picker = picker ?? LetterPicker(random: _random);
     final problem = config.validate();
     if (problem != null) throw ArgumentError('Invalid single player config: $problem');
@@ -157,6 +156,7 @@ class SinglePlayerEngine {
     _advanceRounds();
     return List.unmodifiable(_spans);
   }
+
   List<SessionAnswer> get answers => List.unmodifiable(_answers);
 
   String get currentLetter {
@@ -192,10 +192,10 @@ class SinglePlayerEngine {
   double get accuracy => attempts == 0 ? 0 : (confirmedCount + provisionalCount) / attempts;
 
   SinglePlayerScore get score => SinglePlayerScore(
-        confirmedWords: confirmedCount,
-        provisionalWords: provisionalCount,
-        difficulty: config.difficulty,
-      );
+    confirmedWords: confirmedCount,
+    provisionalWords: provisionalCount,
+    difficulty: config.difficulty,
+  );
 
   // ------------------------------------------------------------- gameplay
   SubmitOutcome submit(String raw) {
@@ -239,11 +239,13 @@ class SinglePlayerEngine {
       if (config.letterMode == LetterMode.perWord) {
         _newSpan(timer.elapsed, rotateCategory: true);
       } else if (config.letterMode == LetterMode.fixed && config.categoryMode == CategoryMode.mixed) {
-        _spans.add(LetterSpan(
-          letter: span.letter,
-          categoryIds: _rotateCategory(span.categoryIds, span.letter),
-          start: timer.elapsed,
-        ));
+        _spans.add(
+          LetterSpan(
+            letter: span.letter,
+            categoryIds: _rotateCategory(span.categoryIds, span.letter),
+            start: timer.elapsed,
+          ),
+        );
       }
     }
     return SubmitOutcome.recorded(answer);
@@ -283,8 +285,7 @@ class SinglePlayerEngine {
   List<String> _rotateCategory(List<String> current, String? letter) {
     var pool = config.categoryIds.where((id) => !current.contains(id)).toList();
     if (letter != null) {
-      final answerable =
-          pool.where((id) => (vocabulary.letterCounts([id], config.language)[letter] ?? 0) > 0).toList();
+      final answerable = pool.where((id) => (vocabulary.letterCounts([id], config.language)[letter] ?? 0) > 0).toList();
       if (answerable.isNotEmpty) pool = answerable;
     }
     if (pool.isEmpty) return current;

@@ -42,12 +42,7 @@ void main() {
       vocabulary: vocab.index,
       letterProfiles: vocab.letterProfiles,
       random: Random(seed),
-      timer: GameTimer(
-        source: clock,
-        duration: config.duration,
-        startedAt: clock.now(),
-        pauseEnabled: pause,
-      ),
+      timer: GameTimer(source: clock, duration: config.duration, startedAt: clock.now(), pauseEnabled: pause),
     );
   }
 
@@ -153,10 +148,7 @@ void main() {
     }
 
     test('custom duration validated', () {
-      expect(
-        () => engine(seconds: 5),
-        throwsArgumentError,
-      );
+      expect(() => engine(seconds: 5), throwsArgumentError);
       expect(engine(seconds: 45).timer.duration, const Duration(seconds: 45));
     });
   });

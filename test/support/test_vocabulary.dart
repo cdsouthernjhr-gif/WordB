@@ -28,8 +28,9 @@ class BundledVocabulary {
           entries.add(VocabularyEntry(categoryId: id, language: lang, word: words.first, canonicalWord: words.first));
           canonical.putIfAbsent('$id/$lang', () => []).add(words.first);
           for (final alias in words.skip(1)) {
-            entries.add(VocabularyEntry(
-                categoryId: id, language: lang, word: alias, canonicalWord: words.first, isAlias: true));
+            entries.add(
+              VocabularyEntry(categoryId: id, language: lang, word: alias, canonicalWord: words.first, isAlias: true),
+            );
           }
         }
       });

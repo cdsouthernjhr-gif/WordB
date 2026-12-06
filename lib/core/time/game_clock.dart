@@ -47,10 +47,10 @@ class GameTimer {
     this.pauseEnabled = false,
     this.pausePolicy = const PausePolicy(),
     int restoredPauseCount = 0,
-  })  : _monoOrigin = source.monotonic(),
-        _restoredRaw = restoredElapsed + restoredPaused,
-        _pausedTotal = restoredPaused,
-        _pauseCount = restoredPauseCount;
+  }) : _monoOrigin = source.monotonic(),
+       _restoredRaw = restoredElapsed + restoredPaused,
+       _pausedTotal = restoredPaused,
+       _pauseCount = restoredPauseCount;
 
   final TimeSource source;
   final Duration duration;

@@ -37,7 +37,11 @@ void main() {
       expect(picker.pick(profile: profile, avoid: 'A'), 'B');
     }
     const single = LetterProfile(weights: {'A': 1});
-    expect(picker.pick(profile: single, avoid: 'A'), 'A', reason: 'no alternative available');
+    expect(
+      picker.pick(profile: single, avoid: 'A'),
+      'A',
+      reason: 'no alternative available',
+    );
   });
 
   test('prefers letters the category can answer', () {
@@ -57,7 +61,10 @@ void main() {
 
   test('all letters disabled falls back safely', () {
     final picker = LetterPicker(random: Random(1));
-    final l = picker.pick(profile: const LetterProfile(weights: {}), extraDisabled: alphabet.toSet());
+    final l = picker.pick(
+      profile: const LetterProfile(weights: {}),
+      extraDisabled: alphabet.toSet(),
+    );
     expect(alphabet, contains(l));
   });
 }

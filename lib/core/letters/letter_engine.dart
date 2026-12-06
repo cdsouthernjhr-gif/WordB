@@ -17,10 +17,9 @@ class LetterProfile {
   factory LetterProfile.uniform() => LetterProfile(weights: {for (final l in alphabet) l: 1});
 
   factory LetterProfile.fromJson(Map<String, dynamic> json) => LetterProfile(
-        weights: (json['weights'] as Map<String, dynamic>)
-            .map((k, v) => MapEntry(k.toUpperCase(), (v as num).toDouble())),
-        disabled: ((json['disabled'] as List?) ?? const []).map((e) => '$e'.toUpperCase()).toSet(),
-      );
+    weights: (json['weights'] as Map<String, dynamic>).map((k, v) => MapEntry(k.toUpperCase(), (v as num).toDouble())),
+    disabled: ((json['disabled'] as List?) ?? const []).map((e) => '$e'.toUpperCase()).toSet(),
+  );
 
   final Map<String, num> weights;
   final Set<String> disabled;
@@ -78,7 +77,10 @@ class LetterPicker {
     };
     if (candidates.isEmpty) {
       // Everything disabled: fall back to any non-player-disabled letter.
-      candidates = {for (final l in alphabet) if (!extraDisabled.contains(l)) l: 1};
+      candidates = {
+        for (final l in alphabet)
+          if (!extraDisabled.contains(l)) l: 1,
+      };
       if (candidates.isEmpty) candidates = {for (final l in alphabet) l: 1};
     }
 

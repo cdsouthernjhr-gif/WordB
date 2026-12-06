@@ -97,8 +97,7 @@ class VocabularyIndex {
   }
 
   /// Display form of a canonical key, e.g. "brunei" -> "Brunei".
-  String displayFor(String categoryId, String canonicalKey) =>
-      _display[categoryId]?[canonicalKey] ?? canonicalKey;
+  String displayFor(String categoryId, String canonicalKey) => _display[categoryId]?[canonicalKey] ?? canonicalKey;
 
   /// Categories (by id) that contain [key] in any language.
   Set<String> categoriesContaining(String key) => _allKeys[key] ?? const {};

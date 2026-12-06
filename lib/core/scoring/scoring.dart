@@ -6,11 +6,7 @@ import '../domain/game_enums.dart';
 ///   duplicate / invalid   -> 0
 ///   final = round(base * difficulty multiplier)
 class SinglePlayerScore {
-  const SinglePlayerScore({
-    required this.confirmedWords,
-    required this.provisionalWords,
-    required this.difficulty,
-  });
+  const SinglePlayerScore({required this.confirmedWords, required this.provisionalWords, required this.difficulty});
 
   static const int pointsPerWord = 10;
 
@@ -43,18 +39,12 @@ class RoundAnswerInput {
 ///   unique valid answer        -> eligiblePlayers points
 ///   valid answer in a group >1 -> 1 point each (never divided)
 ///   invalid / empty            -> 0
-Map<String, int> multiplayerRoundScores({
-  required int eligiblePlayers,
-  required List<RoundAnswerInput> answers,
-}) {
+Map<String, int> multiplayerRoundScores({required int eligiblePlayers, required List<RoundAnswerInput> answers}) {
   final groups = <String, int>{};
   for (final a in answers.where((a) => a.isValid)) {
     groups[a.identity] = (groups[a.identity] ?? 0) + 1;
   }
-  return {
-    for (final a in answers)
-      a.playerId: !a.isValid ? 0 : (groups[a.identity] == 1 ? eligiblePlayers : 1),
-  };
+  return {for (final a in answers) a.playerId: !a.isValid ? 0 : (groups[a.identity] == 1 ? eligiblePlayers : 1)};
 }
 
 /// Standard competition ranking ("1224"): ties share a rank.

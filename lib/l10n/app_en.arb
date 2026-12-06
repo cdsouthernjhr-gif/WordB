@@ -1,1 +1,621 @@
-{"@@locale":"en","appTitle":"Word Battle"}
+{
+  "@@locale": "en",
+  "appTitle": "Word Battle",
+  "tagline": "Pick a letter. Beat the clock.",
+  "loading": "Loading…",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "close": "Close",
+  "continueLabel": "Continue",
+  "back": "Back",
+  "next": "Next",
+  "done": "Done",
+  "skip": "Skip",
+  "yes": "Yes",
+  "no": "No",
+  "ok": "OK",
+  "edit": "Edit",
+  "share": "Share",
+  "copy": "Copy",
+  "copied": "Copied to clipboard",
+  "seconds": "{count}s",
+  "@seconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "secondsLong": "{count} seconds",
+  "@secondsLong": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "points": "{count} pts",
+  "@points": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorGeneric": "Something went wrong. Please try again.",
+  "errorWithCode": "Error: {message}",
+  "@errorWithCode": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "offline": "Offline",
+  "online": "Online",
+  "offlineBanner": "You are offline. Single player still works.",
+  "serverNotConfigured": "Online play is not configured in this build.",
+  "requiresInternet": "Multiplayer needs an internet connection.",
+  "onboardingTitle1": "One letter, endless words",
+  "onboardingBody1": "Get a random starting letter and a category. Think fast!",
+  "onboardingTitle2": "Battle your friends",
+  "onboardingBody2": "Up to 10 players. Unique answers earn the most points.",
+  "onboardingTitle3": "Train offline",
+  "onboardingBody3": "Single player works without internet in English and Bahasa Melayu.",
+  "getStarted": "Get started",
+  "login": "Log in",
+  "logout": "Log out",
+  "register": "Create account",
+  "email": "Email",
+  "password": "Password",
+  "displayName": "Display name",
+  "continueAsGuest": "Play as guest",
+  "noAccount": "No account yet? Create one",
+  "haveAccount": "Already have an account? Log in",
+  "invalidEmail": "Enter a valid email",
+  "passwordTooShort": "At least 8 characters",
+  "nameInvalid": "1 to 24 characters",
+  "checkEmailToConfirm": "Check your email to confirm your account, then log in.",
+  "signedInAs": "Signed in as {name}",
+  "@signedInAs": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "guestMode": "Guest",
+  "guestAccountNote": "Guest accounts are anonymous. Create an account to keep your progress across devices.",
+  "linkGuestTitle": "Link offline games?",
+  "linkGuestBody": "{count} single-player games on this device can be added to your account. They will be uploaded as locally recorded results.",
+  "@linkGuestBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "linkGuestAction": "Link games",
+  "linkedGames": "Linked {count} games",
+  "@linkedGames": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "home": "Home",
+  "play": "Play",
+  "chooseMode": "Choose a game mode",
+  "multiplayerMode": "Multiplayer",
+  "multiplayerModeDesc": "Play with friends, family or other players. Create a private room or join using a room code.",
+  "singlePlayerMode": "Single Player",
+  "singlePlayerModeDesc": "Play alone, challenge the clock and find as many words as possible.",
+  "statistics": "Statistics",
+  "leaderboard": "Leaderboard",
+  "history": "History",
+  "myCategories": "My categories",
+  "profile": "Profile",
+  "settings": "Settings",
+  "personalBest": "Personal best",
+  "language": "Language",
+  "appLanguage": "App language",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "soundEffects": "Sound & haptics",
+  "allowPause": "Allow pausing in single player",
+  "allowPauseDesc": "Up to 3 pauses, 60 seconds in total. The letter is hidden while paused.",
+  "dictionary": "Dictionary",
+  "dictionaryStatus": "Version {version} · {count} words",
+  "@dictionaryStatus": {
+    "placeholders": {
+      "version": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkForUpdates": "Check for updates",
+  "dictionaryUpToDate": "Dictionary is up to date",
+  "dictionaryUpdated": "Dictionary updated",
+  "pendingUploads": "{count} results waiting to sync",
+  "@pendingUploads": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncNow": "Sync now",
+  "about": "About",
+  "english": "English",
+  "malay": "Bahasa Melayu",
+  "mixedLanguages": "BM + English",
+  "singlePlayerSetup": "Single player setup",
+  "selectLanguage": "Select language",
+  "selectCategory": "Select category",
+  "selectLetterMode": "Letter mode",
+  "selectDuration": "Duration",
+  "selectDifficulty": "Difficulty",
+  "categoryModeSingle": "One category",
+  "categoryModeMultiple": "Multiple categories",
+  "categoryModeRandom": "Random category",
+  "categoryModeMixed": "Mixed categories",
+  "categoryModeSingleDesc": "Every word must belong to the chosen category.",
+  "categoryModeMultipleDesc": "A word may belong to any selected category.",
+  "categoryModeRandomDesc": "We pick one category for you when the game starts.",
+  "categoryModeMixedDesc": "The category changes as you play.",
+  "selectedCount": "{count} selected",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectAll": "Select all",
+  "clearSelection": "Clear",
+  "letterModeFixed": "Fixed letter",
+  "letterModeFixedDesc": "One letter for the whole game. Find as many words as you can!",
+  "letterModePerWord": "New letter per word",
+  "letterModePerWordDesc": "A new letter appears after every accepted answer.",
+  "letterModePerRound": "New letter per round",
+  "letterModePerRoundDesc": "The letter changes every mini-round.",
+  "miniRoundDuration": "Mini-round length",
+  "customDuration": "Custom",
+  "customDurationHint": "Seconds (10–3600)",
+  "difficultyEasy": "Easy",
+  "difficultyNormal": "Normal",
+  "difficultyHard": "Hard",
+  "difficultyDesc": "{multiplier}× points · {detail}",
+  "@difficultyDesc": {
+    "placeholders": {
+      "multiplier": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "difficultyEasyDetail": "common letters only",
+  "difficultyNormalDetail": "balanced letters",
+  "difficultyHardDetail": "any letter can appear",
+  "validationPolicy": "Unknown words",
+  "policyStrict": "Strict dictionary",
+  "policyStrictDesc": "Words not in the dictionary are rejected.",
+  "policyPractice": "Practice",
+  "policyPracticeDesc": "Unknown words are accepted provisionally and marked for review. Practice games do not count as personal bests.",
+  "disabledLetters": "Excluded letters",
+  "disabledLettersDesc": "Tap letters you never want to get.",
+  "instructions": "How to play",
+  "instructionsBody": "Type words that start with the letter shown and belong to the category. Each new valid word is worth 10 points, multiplied by the difficulty. Repeated and invalid words score nothing. The game ends when the timer reaches zero.",
+  "startGame": "Start game",
+  "quickStart": "Quick start",
+  "noCategorySelected": "Select at least one category",
+  "invalidDuration": "Choose between 10 and 3600 seconds",
+  "invalidMiniRound": "Mini-round must be at least 5 s and shorter than the game",
+  "resumeGameTitle": "Unfinished game",
+  "resumeGameBody": "A game was interrupted. Resume it (the clock kept running) or end it now?",
+  "resume": "Resume",
+  "endGame": "End game",
+  "startingLetter": "Starting letter",
+  "category": "Category",
+  "categories": "Categories",
+  "timeLeft": "Time left",
+  "typeAWord": "Type a word starting with {letter}",
+  "@typeAWord": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "submit": "Submit",
+  "score": "Score",
+  "words": "Words",
+  "acceptedWords": "Accepted words",
+  "feedbackValid": "✓ {word} +{points}",
+  "@feedbackValid": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      },
+      "points": {
+        "type": "int"
+      }
+    }
+  },
+  "feedbackProvisional": "? {word} accepted provisionally",
+  "@feedbackProvisional": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackDuplicate": "Already used: {word}",
+  "@feedbackDuplicate": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackInvalidLetter": "Must start with {letter}",
+  "@feedbackInvalidLetter": {
+    "placeholders": {
+      "letter": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackInvalidCategory": "{word} is not in this category",
+  "@feedbackInvalidCategory": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackUnknown": "{word} is not in the dictionary",
+  "@feedbackUnknown": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackMalformed": "Letters, numbers, spaces, - and ' only",
+  "paused": "Paused",
+  "pause": "Pause",
+  "pausesLeft": "{count} pauses left",
+  "@pausesLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "timeUp": "Time's up!",
+  "newLetter": "New letter!",
+  "nextLetterIn": "Next letter in {seconds}s",
+  "@nextLetterIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "quitGameTitle": "Quit this game?",
+  "quitGameBody": "Your score so far will be saved.",
+  "quit": "Quit",
+  "results": "Results",
+  "finalScore": "Final score",
+  "scoreBreakdown": "{base} base × {multiplier} = {total}",
+  "@scoreBreakdown": {
+    "placeholders": {
+      "base": {
+        "type": "int"
+      },
+      "multiplier": {
+        "type": "String"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "totalValidWords": "Valid words",
+  "uniqueWords": "Unique words",
+  "provisionalWords": "Provisional words",
+  "invalidAttempts": "Invalid attempts",
+  "duplicateAttempts": "Duplicate attempts",
+  "accuracy": "Accuracy",
+  "gameDuration": "Duration",
+  "letterHistory": "Letters",
+  "rejectedWords": "Rejected words",
+  "newPersonalBest": "New personal best!",
+  "bestComparison": "Best: {best} ({diff})",
+  "@bestComparison": {
+    "placeholders": {
+      "best": {
+        "type": "int"
+      },
+      "diff": {
+        "type": "String"
+      }
+    }
+  },
+  "playAgain": "Play again",
+  "practiceLabel": "Practice",
+  "provisionalLabel": "provisional",
+  "verificationLocal": "Recorded on this device (not verified by the server)",
+  "verificationRechecked": "Words re-checked by the server",
+  "verificationMismatch": "Server dictionary disagrees with this result",
+  "shareResultText": "I scored {score} in Word Battle ({category}, letter {letters}) with {words} words!",
+  "@shareResultText": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "category": {
+        "type": "String"
+      },
+      "letters": {
+        "type": "String"
+      },
+      "words": {
+        "type": "int"
+      }
+    }
+  },
+  "reason_invalid_letter": "wrong letter",
+  "reason_invalid_category": "wrong category",
+  "reason_unknown_pending_review": "not in dictionary",
+  "reason_duplicate": "repeated",
+  "reason_malformed": "invalid characters",
+  "reason_empty": "no answer",
+  "singlePlayerHistory": "Single player history",
+  "noGamesYet": "No games yet. Play one!",
+  "filters": "Filters",
+  "allLanguages": "All languages",
+  "allCategories": "All categories",
+  "allDurations": "All durations",
+  "last7Days": "Last 7 days",
+  "last30Days": "Last 30 days",
+  "allTime": "All time",
+  "totalSessions": "Games played",
+  "highestScore": "Highest score",
+  "totalAccepted": "Words found",
+  "averageAccuracy": "Average accuracy",
+  "bestCategory": "Best category",
+  "bestLetter": "Best letter",
+  "bestDuration": "Best duration",
+  "totalPlayTime": "Total play time",
+  "multiplayerStats": "Multiplayer",
+  "singlePlayerStats": "Single player",
+  "totalGames": "Games",
+  "wins": "Wins",
+  "totalPoints": "Total points",
+  "averageScore": "Average score",
+  "uniqueAnswers": "Unique answers",
+  "duplicateAnswers": "Duplicate answers",
+  "ranking": "Ranking",
+  "rankValue": "#{rank}",
+  "@rankValue": {
+    "placeholders": {
+      "rank": {
+        "type": "int"
+      }
+    }
+  },
+  "signInForOnlineStats": "Sign in to see multiplayer statistics.",
+  "multiplayerHistory": "Multiplayer games",
+  "globalLeaderboard": "Global leaderboard",
+  "leaderboardVerifiedNote": "Single-player ranking uses server re-checked scores only.",
+  "gamesCount": "{count} games",
+  "@gamesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "createRoom": "Create room",
+  "joinRoom": "Join room",
+  "roomCode": "Room code",
+  "roomCodeHint": "6 characters, e.g. K7PQ2M",
+  "roomNotFound": "Room not found. Check the code.",
+  "join": "Join",
+  "avatar": "Avatar",
+  "rounds": "Rounds",
+  "roundDuration": "Round length",
+  "maxPlayers": "Max players",
+  "roomLanguage": "Answer language",
+  "lobby": "Lobby",
+  "shareRoomCode": "Join my Word Battle room with code {code}",
+  "@shareRoomCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "playersCount": "Players {count}/{max}",
+  "@playersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "host": "Host",
+  "ready": "Ready",
+  "notReady": "Not ready",
+  "imReady": "I'm ready",
+  "waitingForPlayers": "Waiting for players…",
+  "waitingForHost": "Waiting for the host to start…",
+  "everyoneMustBeReady": "Everyone must be ready",
+  "needTwoPlayers": "At least 2 players needed",
+  "roomSettings": "Game settings",
+  "leaveRoom": "Leave room",
+  "leaveRoomConfirm": "Leave this room?",
+  "makeHost": "Make host",
+  "kick": "Remove",
+  "you": "you",
+  "online_status": "online",
+  "offline_status": "away",
+  "roundOf": "Round {current}/{total}",
+  "@roundOf": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "getReady": "Get ready…",
+  "yourAnswer": "Your answer",
+  "oneAnswerOnly": "One answer per round — make it unique!",
+  "answerSubmitted": "Answer locked in: {answer}",
+  "@answerSubmitted": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "submittedCount": "{count}/{total} answered",
+  "@submittedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "waitingForResults": "Waiting for results…",
+  "notEligible": "You joined mid-round. You'll play from the next round.",
+  "roundResults": "Round results",
+  "uniqueAnswer": "Unique!",
+  "sharedAnswer": "Shared by {count}",
+  "@sharedAnswer": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noAnswer": "No answer",
+  "dispute": "Dispute",
+  "disputeReason": "Why should this be changed?",
+  "disputeAccept": "Ask to ACCEPT this answer",
+  "disputeReject": "Ask to REJECT this answer",
+  "disputeSent": "Dispute sent to the host",
+  "disputes": "Disputes",
+  "disputeWindowLeft": "Disputes close in {seconds}s",
+  "@disputeWindowLeft": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "openDisputes": "{count} open disputes",
+  "@openDisputes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "acceptDispute": "Accept",
+  "rejectDispute": "Reject",
+  "answerReview": "Answer review",
+  "needsReview": "Needs review",
+  "reviewAccept": "Valid",
+  "reviewReject": "Invalid",
+  "nextRound": "Next round",
+  "seeFinalResults": "Final results",
+  "nextRoundSoon": "Next round starts when the host continues",
+  "finalResults": "Final results",
+  "winner": "Winner",
+  "winners": "Winners",
+  "backToLobby": "Back to lobby",
+  "roomLeaderboard": "Room leaderboard",
+  "endGameEarly": "End game",
+  "endGameConfirm": "End the game now for everyone?",
+  "hostChanged": "{name} is now the host",
+  "@hostChanged": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reconnecting": "Reconnecting…",
+  "scoringRules": "Scoring",
+  "scoringRulesBody": "Unique valid answer: points equal to the number of players at round start. Same answer as others: 1 point each. Invalid, empty or late: 0.",
+  "categoryManagement": "Categories",
+  "defaultCategories": "Default categories",
+  "newCategory": "New category",
+  "editCategory": "Edit category",
+  "categoryNameEn": "Name (English)",
+  "categoryNameMs": "Name (Bahasa Melayu)",
+  "description": "Description",
+  "visibility": "Visibility",
+  "visibilityPrivate": "Private",
+  "visibilityPublic": "Public",
+  "wordList": "Words (one per line, aliases after |)",
+  "wordListHint": "Spider-Man | Spiderman",
+  "archive": "Archive",
+  "unarchive": "Restore",
+  "archived": "Archived",
+  "wordsCount": "{count} words",
+  "@wordsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "localOnly": "On this device only",
+  "noCustomCategories": "No custom categories yet.",
+  "categorySaved": "Category saved",
+  "defaultReadOnly": "Default categories cannot be changed.",
+  "editProfile": "Edit profile",
+  "profileSaved": "Profile saved",
+  "notSignedIn": "Not signed in",
+  "err_ROOM_FULL": "This room is full (10 players).",
+  "err_ROOM_NOT_FOUND": "Room not found.",
+  "err_NOT_HOST": "Only the host can do that.",
+  "err_NOT_ROOM_MEMBER": "You are not in this room.",
+  "err_PLAYERS_NOT_READY": "Not everyone is ready.",
+  "err_NOT_ENOUGH_PLAYERS": "At least 2 players are needed.",
+  "err_LATE_SUBMISSION": "Too late — time was up.",
+  "err_ALREADY_ANSWERED": "You already answered this round.",
+  "err_ROUND_CLOSED": "This round is closed.",
+  "err_NOT_ELIGIBLE": "You are not playing in this round.",
+  "err_RATE_LIMITED": "Too many attempts. Wait a moment.",
+  "err_DISPUTE_WINDOW_CLOSED": "The dispute window has closed.",
+  "err_TOO_MANY_DISPUTES": "You've raised the maximum disputes this round.",
+  "err_ALREADY_DISPUTED": "You already disputed this answer.",
+  "err_DISPUTES_PENDING": "Resolve open disputes first.",
+  "err_KICKED_FROM_ROOM": "You were removed from this room.",
+  "err_NOT_AUTHENTICATED": "Please sign in first.",
+  "err_INVALID_DISPLAY_NAME": "Display name must be 1–24 characters."
+}

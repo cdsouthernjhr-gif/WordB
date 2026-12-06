@@ -57,8 +57,7 @@ enum LetterMode {
   const LetterMode(this.wire);
   final String wire;
 
-  static LetterMode fromWire(String value) =>
-      values.firstWhere((e) => e.wire == value, orElse: () => LetterMode.fixed);
+  static LetterMode fromWire(String value) => values.firstWhere((e) => e.wire == value, orElse: () => LetterMode.fixed);
 }
 
 enum CategoryMode {
