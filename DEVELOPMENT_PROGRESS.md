@@ -10,7 +10,7 @@ Last updated: 2026-12-06. Branch: `ccr-182987ba-vh8f7p`.
 | `flutter test` | 129 tests passing |
 | Database suite (Postgres 16 + Supabase shim) | 186 SQL assertions + concurrency script passing |
 | Client ↔ server normalization parity | 25 shared fixture cases pass on both sides |
-| Release APK build | **not run** — no Android SDK in the development container |
+| Release APK build | built (single-player test build, no backend config, debug-signed, 66 MB, minSdk 24 / targetSdk 36); not yet installed on a device |
 | Live Supabase project | **not deployed** — migrations, Auth, PostgREST and Realtime were not exercised against a hosted project |
 | Edge Function `room-maintenance` | **not run** — no Deno in the container; the SQL it calls (`maintain_rooms`) is tested |
 | Real devices | **not tested** |
@@ -55,7 +55,8 @@ offline_sync, security, build_and_release (APK + checklist), README.
 
 ## Known gaps and decisions
 
-* **Live integration not yet run.** The next step is to create a Supabase
+* **Live integration not yet run.** The Supabase free plan's two active
+  projects are in use; options are pausing one or self-hosting. The next step is to set up a Supabase
   project, apply the migrations and seed, build the APK, and run the release
   checklist on two or more devices. Realtime private-channel behaviour and
   anonymous-to-email upgrade are the most important things to confirm there.

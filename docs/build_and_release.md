@@ -4,8 +4,9 @@
 
 * Flutter 3.50.x / Dart 3.14.x (this project uses `material_ui`, the
   standalone Material package of current Flutter).
-* Android SDK with platform tools and a JDK 17. Not available in the
-  development container used to write this code, so **the APK build has not been run yet**.
+* Android SDK (platform 36, build-tools 36.0.0, NDK 28.2.13676358; Gradle
+  installs CMake itself) and a JDK 17 or 21. A release build without
+  Supabase settings has been built successfully with JDK 21.
 * Supabase CLI (for migrations, seed and Edge Functions).
 
 ## 1. Backend

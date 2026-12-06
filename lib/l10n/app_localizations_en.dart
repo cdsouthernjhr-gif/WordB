@@ -102,7 +102,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get offlineBanner => 'You are offline. Single player still works.';
 
   @override
-  String get serverNotConfigured => 'Online play is not configured in this build.';
+  String get serverNotConfigured =>
+      'Online play is not configured in this build.';
 
   @override
   String get requiresInternet => 'Multiplayer needs an internet connection.';
@@ -111,19 +112,22 @@ class AppLocalizationsEn extends AppLocalizations {
   String get onboardingTitle1 => 'One letter, endless words';
 
   @override
-  String get onboardingBody1 => 'Get a random starting letter and a category. Think fast!';
+  String get onboardingBody1 =>
+      'Get a random starting letter and a category. Think fast!';
 
   @override
   String get onboardingTitle2 => 'Battle your friends';
 
   @override
-  String get onboardingBody2 => 'Up to 10 players. Unique answers earn the most points.';
+  String get onboardingBody2 =>
+      'Up to 10 players. Unique answers earn the most points.';
 
   @override
   String get onboardingTitle3 => 'Train offline';
 
   @override
-  String get onboardingBody3 => 'Single player works without internet in English and Bahasa Melayu.';
+  String get onboardingBody3 =>
+      'Single player works without internet in English and Bahasa Melayu.';
 
   @override
   String get getStarted => 'Get started';
@@ -165,7 +169,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get nameInvalid => '1 to 24 characters';
 
   @override
-  String get checkEmailToConfirm => 'Check your email to confirm your account, then log in.';
+  String get checkEmailToConfirm =>
+      'Check your email to confirm your account, then log in.';
 
   @override
   String signedInAs(String name) {
@@ -215,7 +220,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get singlePlayerMode => 'Single Player';
 
   @override
-  String get singlePlayerModeDesc => 'Play alone, challenge the clock and find as many words as possible.';
+  String get singlePlayerModeDesc =>
+      'Play alone, challenge the clock and find as many words as possible.';
 
   @override
   String get statistics => 'Statistics';
@@ -263,7 +269,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get allowPause => 'Allow pausing in single player';
 
   @override
-  String get allowPauseDesc => 'Up to 3 pauses, 60 seconds in total. The letter is hidden while paused.';
+  String get allowPauseDesc =>
+      'Up to 3 pauses, 60 seconds in total. The letter is hidden while paused.';
 
   @override
   String get dictionary => 'Dictionary';
@@ -333,13 +340,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get categoryModeMixed => 'Mixed categories';
 
   @override
-  String get categoryModeSingleDesc => 'Every word must belong to the chosen category.';
+  String get categoryModeSingleDesc =>
+      'Every word must belong to the chosen category.';
 
   @override
-  String get categoryModeMultipleDesc => 'A word may belong to any selected category.';
+  String get categoryModeMultipleDesc =>
+      'A word may belong to any selected category.';
 
   @override
-  String get categoryModeRandomDesc => 'We pick one category for you when the game starts.';
+  String get categoryModeRandomDesc =>
+      'We pick one category for you when the game starts.';
 
   @override
   String get categoryModeMixedDesc => 'The category changes as you play.';
@@ -359,13 +369,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get letterModeFixed => 'Fixed letter';
 
   @override
-  String get letterModeFixedDesc => 'One letter for the whole game. Find as many words as you can!';
+  String get letterModeFixedDesc =>
+      'One letter for the whole game. Find as many words as you can!';
 
   @override
   String get letterModePerWord => 'New letter per word';
 
   @override
-  String get letterModePerWordDesc => 'A new letter appears after every accepted answer.';
+  String get letterModePerWordDesc =>
+      'A new letter appears after every accepted answer.';
 
   @override
   String get letterModePerRound => 'New letter per round';
@@ -447,13 +459,15 @@ class AppLocalizationsEn extends AppLocalizations {
   String get invalidDuration => 'Choose between 10 and 3600 seconds';
 
   @override
-  String get invalidMiniRound => 'Mini-round must be at least 5 s and shorter than the game';
+  String get invalidMiniRound =>
+      'Mini-round must be at least 5 s and shorter than the game';
 
   @override
   String get resumeGameTitle => 'Unfinished game';
 
   @override
-  String get resumeGameBody => 'A game was interrupted. Resume it (the clock kept running) or end it now?';
+  String get resumeGameBody =>
+      'A game was interrupted. Resume it (the clock kept running) or end it now?';
 
   @override
   String get resume => 'Resume';
@@ -610,16 +624,23 @@ class AppLocalizationsEn extends AppLocalizations {
   String get provisionalLabel => 'provisional';
 
   @override
-  String get verificationLocal => 'Recorded on this device (not verified by the server)';
+  String get verificationLocal =>
+      'Recorded on this device (not verified by the server)';
 
   @override
   String get verificationRechecked => 'Words re-checked by the server';
 
   @override
-  String get verificationMismatch => 'Server dictionary disagrees with this result';
+  String get verificationMismatch =>
+      'Server dictionary disagrees with this result';
 
   @override
-  String shareResultText(int score, String category, String letters, int words) {
+  String shareResultText(
+    int score,
+    String category,
+    String letters,
+    int words,
+  ) {
     return 'I scored $score in Word Battle ($category, letter $letters) with $words words!';
   }
 
@@ -734,7 +755,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get globalLeaderboard => 'Global leaderboard';
 
   @override
-  String get leaderboardVerifiedNote => 'Single-player ranking uses server re-checked scores only.';
+  String get leaderboardVerifiedNote =>
+      'Single-player ranking uses server re-checked scores only.';
 
   @override
   String gamesCount(int count) {
@@ -863,7 +885,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get waitingForResults => 'Waiting for results…';
 
   @override
-  String get notEligible => 'You joined mid-round. You\'ll play from the next round.';
+  String get notEligible =>
+      'You joined mid-round. You\'ll play from the next round.';
 
   @override
   String get roundResults => 'Round results';
@@ -1078,7 +1101,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get err_DISPUTE_WINDOW_CLOSED => 'The dispute window has closed.';
 
   @override
-  String get err_TOO_MANY_DISPUTES => 'You\'ve raised the maximum disputes this round.';
+  String get err_TOO_MANY_DISPUTES =>
+      'You\'ve raised the maximum disputes this round.';
 
   @override
   String get err_ALREADY_DISPUTED => 'You already disputed this answer.';
@@ -1093,5 +1117,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get err_NOT_AUTHENTICATED => 'Please sign in first.';
 
   @override
-  String get err_INVALID_DISPLAY_NAME => 'Display name must be 1–24 characters.';
+  String get err_INVALID_DISPLAY_NAME =>
+      'Display name must be 1–24 characters.';
 }

@@ -99,31 +99,37 @@ class AppLocalizationsMs extends AppLocalizations {
   String get online => 'Dalam talian';
 
   @override
-  String get offlineBanner => 'Anda di luar talian. Mod seorang pemain masih berfungsi.';
+  String get offlineBanner =>
+      'Anda di luar talian. Mod seorang pemain masih berfungsi.';
 
   @override
-  String get serverNotConfigured => 'Permainan dalam talian tidak dikonfigurasi dalam binaan ini.';
+  String get serverNotConfigured =>
+      'Permainan dalam talian tidak dikonfigurasi dalam binaan ini.';
 
   @override
-  String get requiresInternet => 'Mod berbilang pemain memerlukan sambungan internet.';
+  String get requiresInternet =>
+      'Mod berbilang pemain memerlukan sambungan internet.';
 
   @override
   String get onboardingTitle1 => 'Satu huruf, perkataan tanpa had';
 
   @override
-  String get onboardingBody1 => 'Dapatkan huruf permulaan rawak dan satu kategori. Fikir dengan pantas!';
+  String get onboardingBody1 =>
+      'Dapatkan huruf permulaan rawak dan satu kategori. Fikir dengan pantas!';
 
   @override
   String get onboardingTitle2 => 'Bertarung dengan rakan';
 
   @override
-  String get onboardingBody2 => 'Sehingga 10 pemain. Jawapan unik mendapat mata paling banyak.';
+  String get onboardingBody2 =>
+      'Sehingga 10 pemain. Jawapan unik mendapat mata paling banyak.';
 
   @override
   String get onboardingTitle3 => 'Berlatih di luar talian';
 
   @override
-  String get onboardingBody3 => 'Mod seorang pemain berfungsi tanpa internet dalam Bahasa Inggeris dan Bahasa Melayu.';
+  String get onboardingBody3 =>
+      'Mod seorang pemain berfungsi tanpa internet dalam Bahasa Inggeris dan Bahasa Melayu.';
 
   @override
   String get getStarted => 'Mula';
@@ -165,7 +171,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get nameInvalid => '1 hingga 24 aksara';
 
   @override
-  String get checkEmailToConfirm => 'Semak e-mel anda untuk mengesahkan akaun, kemudian log masuk.';
+  String get checkEmailToConfirm =>
+      'Semak e-mel anda untuk mengesahkan akaun, kemudian log masuk.';
 
   @override
   String signedInAs(String name) {
@@ -215,7 +222,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get singlePlayerMode => 'Seorang Pemain';
 
   @override
-  String get singlePlayerModeDesc => 'Main sendirian, cabar masa dan cari seberapa banyak perkataan yang boleh.';
+  String get singlePlayerModeDesc =>
+      'Main sendirian, cabar masa dan cari seberapa banyak perkataan yang boleh.';
 
   @override
   String get statistics => 'Statistik';
@@ -263,7 +271,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get allowPause => 'Benarkan jeda dalam mod seorang pemain';
 
   @override
-  String get allowPauseDesc => 'Sehingga 3 kali jeda, jumlah 60 saat. Huruf disembunyikan semasa jeda.';
+  String get allowPauseDesc =>
+      'Sehingga 3 kali jeda, jumlah 60 saat. Huruf disembunyikan semasa jeda.';
 
   @override
   String get dictionary => 'Kamus';
@@ -333,13 +342,16 @@ class AppLocalizationsMs extends AppLocalizations {
   String get categoryModeMixed => 'Kategori bercampur';
 
   @override
-  String get categoryModeSingleDesc => 'Setiap perkataan mesti tergolong dalam kategori yang dipilih.';
+  String get categoryModeSingleDesc =>
+      'Setiap perkataan mesti tergolong dalam kategori yang dipilih.';
 
   @override
-  String get categoryModeMultipleDesc => 'Perkataan boleh tergolong dalam mana-mana kategori yang dipilih.';
+  String get categoryModeMultipleDesc =>
+      'Perkataan boleh tergolong dalam mana-mana kategori yang dipilih.';
 
   @override
-  String get categoryModeRandomDesc => 'Kami pilih satu kategori untuk anda apabila permainan bermula.';
+  String get categoryModeRandomDesc =>
+      'Kami pilih satu kategori untuk anda apabila permainan bermula.';
 
   @override
   String get categoryModeMixedDesc => 'Kategori bertukar semasa anda bermain.';
@@ -359,13 +371,15 @@ class AppLocalizationsMs extends AppLocalizations {
   String get letterModeFixed => 'Huruf tetap';
 
   @override
-  String get letterModeFixedDesc => 'Satu huruf untuk keseluruhan permainan. Cari seberapa banyak perkataan!';
+  String get letterModeFixedDesc =>
+      'Satu huruf untuk keseluruhan permainan. Cari seberapa banyak perkataan!';
 
   @override
   String get letterModePerWord => 'Huruf baharu setiap perkataan';
 
   @override
-  String get letterModePerWordDesc => 'Huruf baharu muncul selepas setiap jawapan diterima.';
+  String get letterModePerWordDesc =>
+      'Huruf baharu muncul selepas setiap jawapan diterima.';
 
   @override
   String get letterModePerRound => 'Huruf baharu setiap pusingan';
@@ -447,13 +461,15 @@ class AppLocalizationsMs extends AppLocalizations {
   String get invalidDuration => 'Pilih antara 10 hingga 3600 saat';
 
   @override
-  String get invalidMiniRound => 'Pusingan mini mesti sekurang-kurangnya 5 s dan lebih pendek daripada permainan';
+  String get invalidMiniRound =>
+      'Pusingan mini mesti sekurang-kurangnya 5 s dan lebih pendek daripada permainan';
 
   @override
   String get resumeGameTitle => 'Permainan belum selesai';
 
   @override
-  String get resumeGameBody => 'Satu permainan terganggu. Sambung semula (masa terus berjalan) atau tamatkan sekarang?';
+  String get resumeGameBody =>
+      'Satu permainan terganggu. Sambung semula (masa terus berjalan) atau tamatkan sekarang?';
 
   @override
   String get resume => 'Sambung';
@@ -610,16 +626,23 @@ class AppLocalizationsMs extends AppLocalizations {
   String get provisionalLabel => 'sementara';
 
   @override
-  String get verificationLocal => 'Direkod pada peranti ini (tidak disahkan oleh pelayan)';
+  String get verificationLocal =>
+      'Direkod pada peranti ini (tidak disahkan oleh pelayan)';
 
   @override
   String get verificationRechecked => 'Perkataan disemak semula oleh pelayan';
 
   @override
-  String get verificationMismatch => 'Kamus pelayan tidak bersetuju dengan keputusan ini';
+  String get verificationMismatch =>
+      'Kamus pelayan tidak bersetuju dengan keputusan ini';
 
   @override
-  String shareResultText(int score, String category, String letters, int words) {
+  String shareResultText(
+    int score,
+    String category,
+    String letters,
+    int words,
+  ) {
     return 'Saya dapat $score mata dalam Word Battle ($category, huruf $letters) dengan $words perkataan!';
   }
 
@@ -725,7 +748,8 @@ class AppLocalizationsMs extends AppLocalizations {
   }
 
   @override
-  String get signInForOnlineStats => 'Log masuk untuk melihat statistik berbilang pemain.';
+  String get signInForOnlineStats =>
+      'Log masuk untuk melihat statistik berbilang pemain.';
 
   @override
   String get multiplayerHistory => 'Permainan berbilang pemain';
@@ -864,7 +888,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get waitingForResults => 'Menunggu keputusan…';
 
   @override
-  String get notEligible => 'Anda sertai di tengah pusingan. Anda akan bermain dari pusingan seterusnya.';
+  String get notEligible =>
+      'Anda sertai di tengah pusingan. Anda akan bermain dari pusingan seterusnya.';
 
   @override
   String get roundResults => 'Keputusan pusingan';
@@ -933,7 +958,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get seeFinalResults => 'Keputusan akhir';
 
   @override
-  String get nextRoundSoon => 'Pusingan seterusnya bermula apabila hos meneruskan';
+  String get nextRoundSoon =>
+      'Pusingan seterusnya bermula apabila hos meneruskan';
 
   @override
   String get finalResults => 'Keputusan akhir';
@@ -1058,7 +1084,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get err_PLAYERS_NOT_READY => 'Bukan semua bersedia.';
 
   @override
-  String get err_NOT_ENOUGH_PLAYERS => 'Sekurang-kurangnya 2 pemain diperlukan.';
+  String get err_NOT_ENOUGH_PLAYERS =>
+      'Sekurang-kurangnya 2 pemain diperlukan.';
 
   @override
   String get err_LATE_SUBMISSION => 'Terlambat — masa telah tamat.';
@@ -1079,7 +1106,8 @@ class AppLocalizationsMs extends AppLocalizations {
   String get err_DISPUTE_WINDOW_CLOSED => 'Tempoh pertikaian telah tamat.';
 
   @override
-  String get err_TOO_MANY_DISPUTES => 'Anda telah membuat pertikaian maksimum pusingan ini.';
+  String get err_TOO_MANY_DISPUTES =>
+      'Anda telah membuat pertikaian maksimum pusingan ini.';
 
   @override
   String get err_ALREADY_DISPUTED => 'Anda sudah mempertikaikan jawapan ini.';
